@@ -155,7 +155,7 @@ export const PERFIS: PerfilConfig[] = [
   {
     id: "superintendente",
     nome: "Superintendente / Coordenador",
-    nomeCurto: "Superintendente",
+    nomeCurto: "Superintendente/Coordenador",
     descricao:
       "Gestão da unidade, permissões de edição para professores, eventos, avisos e inteligência de mercado.",
     rotaBase: "/superintendente",
