@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { useMemo } from "react";
 import {
   ArrowRight,
   Award,
@@ -22,6 +25,7 @@ import {
   getVideoDownloadUrl,
   getVideoStreamUrl,
 } from "@/lib/media";
+import { useAdminAuth } from "@/components/AdminAuthProvider";
 import { ProfileIcon } from "@/components/ProfileIcon";
 import { TutorialVideoPlayer } from "@/components/TutorialVideoPlayer";
 import type { VideoTutorial } from "@/types/portal";
@@ -45,6 +49,20 @@ function ShortcutIcon({ href }: { href: string }) {
 }
 
 export default function HomePage() {
+  const { isAdmin } = useAdminAuth();
+
+  const perfisVisiveis = useMemo(
+    () => PERFIS.filter((p) => isAdmin || p.id !== "administrador"),
+    [isAdmin]
+  );
+
+  const atalhosVisiveis = useMemo(
+    () => ATALHOS_POPULARES.filter((a) => isAdmin || a.perfil !== "administrador"),
+    [isAdmin]
+  );
+
+  const gridColsClass = isAdmin ? "sm:grid-cols-2 lg:grid-cols-4" : "sm:grid-cols-2 lg:grid-cols-3";
+
   return (
     <div className="mx-auto max-w-7xl space-y-14 px-4 py-10 sm:py-12">
       <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-purple-700 via-purple-800 to-indigo-900 px-6 py-10 text-white shadow-xl sm:px-10 lg:py-12">
@@ -149,8 +167,8 @@ export default function HomePage() {
             acesso.
           </p>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {PERFIS.map((perfil) => {
+        <div className={`grid gap-5 ${gridColsClass}`}>
+          {perfisVisiveis.map((perfil) => {
             const guias = GUIAS_POR_PERFIL[perfil.id];
             const totalVideos = new Set(
               guias.flatMap((g) => g.videos.map((v) => v.arquivo))
@@ -207,8 +225,8 @@ export default function HomePage() {
                 Downloads
               </h2>
               <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
-                Baixe os 4 manuais completos (`.pdf` e `.docx`) ou acesse todos os vídeos tutoriais
-                (`.mp4`) divididos por perfil.
+                Baixe os {perfisVisiveis.length} manuais completos (`.pdf` e `.docx`) ou acesse
+                todos os vídeos tutoriais (`.mp4`) divididos por perfil.
               </p>
             </div>
           </div>
@@ -222,8 +240,8 @@ export default function HomePage() {
           </Link>
         </div>
 
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {PERFIS.map((perfil) => (
+        <div className={`mt-6 grid gap-4 ${gridColsClass}`}>
+          {perfisVisiveis.map((perfil) => (
             <div
               key={perfil.id}
               className="flex flex-col justify-between rounded-2xl border border-purple-100 bg-purple-50/40 p-4 dark:border-purple-900/40 dark:bg-gray-950/60"
@@ -279,7 +297,7 @@ export default function HomePage() {
           </p>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {ATALHOS_POPULARES.map((atalho) => (
+          {atalhosVisiveis.map((atalho) => (
             <Link
               key={atalho.href}
               href={atalho.href}

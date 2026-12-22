@@ -4,24 +4,38 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { ArrowRight, HelpCircle, PlayCircle, Search } from "lucide-react";
 import { DUVIDAS_RAPIDAS, PERFIS } from "@/data/perfis";
+import { useAdminAuth } from "@/components/AdminAuthProvider";
 import { ProfileIcon } from "@/components/ProfileIcon";
 import type { PerfilId } from "@/types/portal";
 
 export default function DuvidasRapidasPage() {
+  const { isAdmin } = useAdminAuth();
   const [perfilFiltro, setPerfilFiltro] = useState<PerfilId | "todos">("todos");
   const [busca, setBusca] = useState("");
 
+  const perfisVisiveis = useMemo(
+    () => PERFIS.filter((p) => isAdmin || p.id !== "administrador"),
+    [isAdmin]
+  );
+
+  const duvidasVisiveis = useMemo(
+    () => DUVIDAS_RAPIDAS.filter((item) => isAdmin || item.perfil !== "administrador"),
+    [isAdmin]
+  );
+
   const filtradas = useMemo(() => {
     const q = busca.trim().toLowerCase();
-    return DUVIDAS_RAPIDAS.filter((item) => {
-      const matchPerfil = perfilFiltro === "todos" || item.perfil === perfilFiltro;
+    const filtroAtual =
+      !isAdmin && perfilFiltro === "administrador" ? "todos" : perfilFiltro;
+    return duvidasVisiveis.filter((item) => {
+      const matchPerfil = filtroAtual === "todos" || item.perfil === filtroAtual;
       const matchTexto =
         !q ||
         item.pergunta.toLowerCase().includes(q) ||
         item.resposta.toLowerCase().includes(q);
       return matchPerfil && matchTexto;
     });
-  }, [busca, perfilFiltro]);
+  }, [busca, duvidasVisiveis, isAdmin, perfilFiltro]);
 
   return (
     <div className="mx-auto max-w-4xl space-y-8 px-4 py-10">
@@ -34,7 +48,7 @@ export default function DuvidasRapidasPage() {
             Central de Dúvidas Rápidas
           </h1>
           <p className="text-sm text-gray-600 dark:text-gray-400">
-            {DUVIDAS_RAPIDAS.length} respostas diretas consolidadas dos quatro manuais oficiais do
+            {duvidasVisiveis.length} respostas diretas consolidadas dos manuais oficiais do
             CPS Carreiras.
           </p>
         </div>
@@ -64,10 +78,10 @@ export default function DuvidasRapidasPage() {
                 : "bg-purple-50 text-purple-900 hover:bg-purple-100 dark:bg-purple-950/60 dark:text-purple-200 dark:hover:bg-purple-900/70"
             }`}
           >
-            Todos ({DUVIDAS_RAPIDAS.length})
+            Todos ({duvidasVisiveis.length})
           </button>
-          {PERFIS.map((perfil) => {
-            const count = DUVIDAS_RAPIDAS.filter((d) => d.perfil === perfil.id).length;
+          {perfisVisiveis.map((perfil) => {
+            const count = duvidasVisiveis.filter((d) => d.perfil === perfil.id).length;
             return (
               <button
                 key={perfil.id}

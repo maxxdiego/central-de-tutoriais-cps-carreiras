@@ -2,6 +2,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { Readable } from "node:stream";
 import { NextRequest, NextResponse } from "next/server";
+import {
+  ADMIN_SESSION_COOKIE,
+  verifyAdminSessionToken,
+} from "@/lib/admin-auth";
 
 const ALLOWED_VIDEO_PATH = /^[a-z0-9/_-]+\.mp4$/;
 
@@ -24,6 +28,17 @@ export async function GET(request: NextRequest) {
     !ALLOWED_VIDEO_PATH.test(fileParam)
   ) {
     return NextResponse.json({ error: "Arquivo de vídeo inválido." }, { status: 400 });
+  }
+
+  if (fileParam.startsWith("administrador/")) {
+    const token = request.cookies.get(ADMIN_SESSION_COOKIE)?.value;
+    const authenticated = await verifyAdminSessionToken(token);
+    if (!authenticated) {
+      return NextResponse.json(
+        { error: "Acesso restrito. Informe a senha da equipe em /administrador/acesso." },
+        { status: 401 }
+      );
+    }
   }
 
   const baseDir = path.resolve(/*turbopackIgnore: true*/ getVideoBaseDir());

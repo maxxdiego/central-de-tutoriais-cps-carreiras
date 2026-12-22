@@ -3,6 +3,10 @@ import path from "node:path";
 import { Readable } from "node:stream";
 import { NextRequest, NextResponse } from "next/server";
 import { isPerfilId } from "@/data/perfis";
+import {
+  ADMIN_SESSION_COOKIE,
+  verifyAdminSessionToken,
+} from "@/lib/admin-auth";
 import type { PerfilId } from "@/types/portal";
 
 const MANUAL_FILES: Record<PerfilId, string> = {
@@ -17,11 +21,14 @@ const MIME_TYPES = {
   docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
 } as const;
 
-function getManualBaseDir() {
-  return (
-    process.env.MANUAL_STORAGE_DIR ??
-    path.join(/*turbopackIgnore: true*/ process.cwd(), "public", "manuais")
-  );
+function getManualBaseDir(perfil: PerfilId) {
+  if (process.env.MANUAL_STORAGE_DIR) {
+    return process.env.MANUAL_STORAGE_DIR;
+  }
+  if (perfil === "administrador") {
+    return path.join(/*turbopackIgnore: true*/ process.cwd(), "private", "manuais");
+  }
+  return path.join(/*turbopackIgnore: true*/ process.cwd(), "public", "manuais");
 }
 
 export async function GET(request: NextRequest) {
@@ -36,8 +43,19 @@ export async function GET(request: NextRequest) {
     );
   }
 
+  if (perfil === "administrador") {
+    const token = request.cookies.get(ADMIN_SESSION_COOKIE)?.value;
+    const authenticated = await verifyAdminSessionToken(token);
+    if (!authenticated) {
+      return NextResponse.json(
+        { error: "Acesso restrito. Informe a senha da equipe em /administrador/acesso." },
+        { status: 401 }
+      );
+    }
+  }
+
   const fileName = `${MANUAL_FILES[perfil]}.${format}`;
-  const baseDir = path.resolve(/*turbopackIgnore: true*/ getManualBaseDir());
+  const baseDir = path.resolve(/*turbopackIgnore: true*/ getManualBaseDir(perfil));
   const filePath = path.resolve(/*turbopackIgnore: true*/ baseDir, fileName);
 
   if (!filePath.startsWith(baseDir)) {

@@ -14,11 +14,13 @@ import {
 } from "lucide-react";
 import { PERFIS, searchGuias } from "@/data/perfis";
 import { useTheme } from "@/components/ThemeProvider";
+import { useAdminAuth } from "@/components/AdminAuthProvider";
 import { ProfileIcon } from "@/components/ProfileIcon";
 
 export function Header() {
   const pathname = usePathname();
   const { theme, toggleTheme } = useTheme();
+  const { isAdmin } = useAdminAuth();
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
 
@@ -44,10 +46,17 @@ export function Header() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, []);
 
+  const perfisVisiveis = useMemo(
+    () => PERFIS.filter((p) => isAdmin || p.id !== "administrador"),
+    [isAdmin]
+  );
+
   const results = useMemo(() => {
     if (!searchOpen) return [];
-    return searchGuias(query).slice(0, 12);
-  }, [query, searchOpen]);
+    return searchGuias(query)
+      .filter(({ perfil }) => isAdmin || perfil !== "administrador")
+      .slice(0, 12);
+  }, [isAdmin, query, searchOpen]);
 
   return (
     <>
@@ -75,7 +84,7 @@ export function Header() {
           </Link>
 
           <nav aria-label="Navegação principal" className="flex flex-wrap items-center gap-1">
-            {PERFIS.map((perfil) => {
+            {perfisVisiveis.map((perfil) => {
               const active = pathname.startsWith(perfil.rotaBase);
               return (
                 <Link

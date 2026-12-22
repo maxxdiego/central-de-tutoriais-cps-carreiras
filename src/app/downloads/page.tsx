@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { GUIAS_POR_PERFIL, PERFIS } from "@/data/perfis";
 import { getManualDownloadUrl, getVideoDownloadUrl } from "@/lib/media";
+import { useAdminAuth } from "@/components/AdminAuthProvider";
 import { ProfileIcon } from "@/components/ProfileIcon";
 import type { PerfilId, VideoTutorial } from "@/types/portal";
 
@@ -24,12 +25,34 @@ interface VideoComContexto {
 }
 
 export default function DownloadsPage() {
+  const { isAdmin } = useAdminAuth();
   const [perfilAtivo, setPerfilAtivo] = useState<PerfilId | "todos">("todos");
   const [busca, setBusca] = useState("");
 
+  const perfisVisiveis = useMemo(
+    () => PERFIS.filter((p) => isAdmin || p.id !== "administrador"),
+    [isAdmin]
+  );
+
+  const totalVideosUnicos = useMemo(() => {
+    const seen = new Set<string>();
+    for (const perfil of perfisVisiveis) {
+      for (const guia of GUIAS_POR_PERFIL[perfil.id]) {
+        for (const video of guia.videos) {
+          seen.add(video.arquivo);
+        }
+      }
+    }
+    return seen.size;
+  }, [perfisVisiveis]);
+
   const dadosPorPerfil = useMemo(() => {
     const q = busca.trim().toLowerCase();
-    return PERFIS.filter((p) => perfilAtivo === "todos" || p.id === perfilAtivo).map((perfil) => {
+    const filtroAtual =
+      !isAdmin && perfilAtivo === "administrador" ? "todos" : perfilAtivo;
+    return perfisVisiveis
+      .filter((p) => filtroAtual === "todos" || p.id === filtroAtual)
+      .map((perfil) => {
       const seen = new Set<string>();
       const videos: VideoComContexto[] = [];
 
@@ -56,7 +79,7 @@ export default function DownloadsPage() {
 
       return { perfil, videos };
     });
-  }, [busca, perfilAtivo]);
+  }, [busca, isAdmin, perfilAtivo, perfisVisiveis]);
 
   return (
     <div className="mx-auto max-w-7xl space-y-10 px-4 py-10">
@@ -71,8 +94,9 @@ export default function DownloadsPage() {
               Baixe os manuais completos e todos os vídeos tutoriais
             </h1>
             <p className="text-sm text-purple-100 sm:text-base">
-              Todo o material oficial do CPS Carreiras organizado por perfil: 4 manuais completos
-              em PDF e DOCX editável e os 32 vídeos em alta qualidade (`.mp4`).
+              Todo o material oficial do CPS Carreiras organizado por perfil:{" "}
+              {perfisVisiveis.length} manuais completos em PDF e DOCX editável e{" "}
+              {totalVideosUnicos} vídeos em alta qualidade (`.mp4`).
             </p>
           </div>
           <div className="grid grid-cols-2 gap-3 sm:w-auto">
@@ -81,7 +105,7 @@ export default function DownloadsPage() {
                 <FileText className="h-4 w-4" aria-hidden="true" />
                 <span className="text-xs font-medium">Manuais</span>
               </div>
-              <p className="mt-1 text-xl font-bold">4 Perfis</p>
+              <p className="mt-1 text-xl font-bold">{perfisVisiveis.length} Perfis</p>
               <p className="text-xs text-purple-200">PDF + DOCX</p>
             </div>
             <div className="rounded-2xl border border-white/15 bg-white/10 px-4 py-3 backdrop-blur">
@@ -89,7 +113,7 @@ export default function DownloadsPage() {
                 <Film className="h-4 w-4" aria-hidden="true" />
                 <span className="text-xs font-medium">Vídeos</span>
               </div>
-              <p className="mt-1 text-xl font-bold">32 Vídeos</p>
+              <p className="mt-1 text-xl font-bold">{totalVideosUnicos} Vídeos</p>
               <p className="text-xs text-purple-200">Formato MP4</p>
             </div>
           </div>
@@ -110,7 +134,7 @@ export default function DownloadsPage() {
             <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
             Todos os Perfis
           </button>
-          {PERFIS.map((perfil) => (
+          {perfisVisiveis.map((perfil) => (
             <button
               key={perfil.id}
               type="button"

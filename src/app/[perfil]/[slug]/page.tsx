@@ -32,6 +32,9 @@ export async function generateMetadata({
   return {
     title: `${guia.titulo} · ${PERFIL_MAP[perfil].nomeCurto} | CPS Carreiras`,
     description: guia.resumo,
+    ...(perfil === "administrador"
+      ? { robots: { index: false, follow: false } }
+      : {}),
   };
 }
 
