@@ -7,6 +7,7 @@ import {
   Download,
   ExternalLink,
   HelpCircle,
+  Lock,
   Moon,
   Search,
   Sun,
@@ -125,6 +126,21 @@ export function Header() {
               <HelpCircle className="h-4 w-4" aria-hidden="true" />
               <span>FAQ</span>
             </Link>
+
+            {!isAdmin && (
+              <Link
+                href="/administrador/acesso"
+                title="Área Restrita (Administrador)"
+                className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm font-medium transition ${
+                  pathname.startsWith("/administrador")
+                    ? "border-transparent bg-gradient-to-r from-purple-600 to-purple-800 text-white shadow-sm"
+                    : "border-purple-200 bg-purple-50/70 text-purple-800 hover:border-purple-400 hover:bg-purple-100/80 dark:border-purple-800/70 dark:bg-purple-950/50 dark:text-purple-200 dark:hover:border-purple-600 dark:hover:bg-purple-950"
+                }`}
+              >
+                <Lock className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Área Restrita</span>
+              </Link>
+            )}
           </nav>
 
           <div className="flex items-center gap-2">
