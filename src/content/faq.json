@@ -1,0 +1,249 @@
+{
+  "items": [
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "question": "Entrei pela primeira vez e apareceu a janela Mapeamento de Carreira",
+      "answer": "Clique em \"Iniciar\", responda aos blocos de perguntas da IA e clique no botão roxo de finalização ao final para concluir o Mapeamento de Carreira e salvar suas respostas.",
+      "id": "faq-001"
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "question": "Para que serve o \"Botão do Pânico\" na Página Inicial?",
+      "answer": "Ele reúne trilhas específicas recomendadas pela plataforma que precisam de atenção imediata, focadas em competências complementares (como soft skills) além das trilhas técnicas da sua área.",
+      "id": "faq-002"
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "question": "Como voltar rapidamente para a minha Página Inicial do Estudante?",
+      "answer": "Abra o menu lateral (☰) no canto superior esquerdo, expanda \"Meu Aprendizado\" e clique em \"Meu Acesso\".",
+      "id": "faq-003"
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "question": "Não consigo editar meu E-mail Institucional ou CPF no Meu Perfil",
+      "answer": "Esses dois campos vêm da base oficial do CPS e são bloqueados por segurança. Você pode atualizar livremente seu Nome Completo, Email Pessoal, Foto, Redes Sociais e Senha.",
+      "id": "faq-004"
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "question": "As próximas formações de uma trilha aparecem com cadeado",
+      "answer": "As formações da trilha seguem ordem sequencial: conclua a videoaula e o Quiz da formação atual para avançar no percurso.",
+      "id": "faq-005"
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "question": "Onde encontro os certificados das trilhas que concluí?",
+      "answer": "Abra o menu lateral (☰) > \"Meu Aprendizado\" > \"Meus Certificados\" para visualizar seus certificados e a carga horária acumulada.",
+      "id": "faq-006"
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "question": "Quero praticar entrevista para outra empresa ou vaga",
+      "answer": "Ao final do relatório do Simulador de Entrevista com IA, clique no botão roxo \"Nova Simulação\" para iniciar um novo treino.",
+      "id": "faq-007"
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "question": "Preciso de tradução em Libras ou tela com menos brilho",
+      "answer": "Clique no botão azul lateral \"Acessível em VLibras\" para ativar o intérprete 3D, ou clique no ícone de sol/lua no topo direito para ativar o Modo Escuro.",
+      "id": "faq-008"
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "question": "Estou usando um computador de laboratório da Etec ou Fatec",
+      "answer": "Não marque \"Lembrar-me\" no login e, ao terminar, clique sempre na sua foto no canto superior direito > \"Sair\".",
+      "id": "faq-009"
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "question": "Como voltar para a minha Página Inicial?",
+      "answer": "Abra o menu lateral (canto superior esquerdo) e clique em Meu Aprendizado > Meu Acesso.",
+      "id": "faq-010"
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "question": "Para que serve o Botão do Pânico no meu perfil?",
+      "answer": "Localizado abaixo do nome e ao lado da foto de perfil, exibe trilhas específicas sugeridas pela plataforma (como soft skills e temas transversais) que complementam as trilhas regulares.",
+      "id": "faq-011"
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "question": "Como atualizar minha foto, redes sociais ou senha?",
+      "answer": "Clique na sua foto de perfil (canto superior direito) > Ver Perfil > aba Editar Dados. Após ajustar os campos, clique em Salvar Alterações.",
+      "id": "faq-012"
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "question": "Qual é o foco das Trilhas Formativas para o Professor?",
+      "answer": "Servem como ambiente de aperfeiçoamento contínuo do docente, com videoaulas, quizzes e emissão de certificados em Meu Aprendizado > Meus Certificados.",
+      "id": "faq-013"
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "question": "Por que o Simulador de Entrevista e as Plataformas de Emprego aparecem para o docente?",
+      "answer": "São ferramentas voltadas principalmente aos alunos, mas disponibilizadas ao professor para apoio, testes práticos e orientação de carreira aos estudantes.",
+      "id": "faq-014"
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "question": "Como divulgar um evento ou aviso para os alunos da minha unidade?",
+      "answer": "Acesse Área da Unidade no menu lateral e clique em + Novo Evento ou Novo Aviso no topo da tela. Essas ações ficam disponíveis quando o Superintendente concede permissão de edição ao docente.",
+      "id": "faq-015"
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "question": "Atuo em mais de uma escola. Como trocar a unidade exibida na Área da Unidade?",
+      "answer": "Clique sobre o nome da unidade no topo da Área da Unidade para abrir o menu SUAS UNIDADES e selecione a unidade desejada.",
+      "id": "faq-016"
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "question": "Como incluir uma nova empresa parceira no mapa e na listagem?",
+      "answer": "Acesse Cadastrar Empresa no menu lateral, clique em + Nova Empresa e preencha as abas Dados Básicos, Endereço e Acesso ao Sistema.",
+      "id": "faq-017"
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "question": "De onde vêm os dados exibidos no Dashboard (Relatório da fonte de talentos)?",
+      "answer": "Os indicadores, gráficos e rankings do Dashboard são provenientes da base de dados do LinkedIn (LinkedIn Talent Insights).",
+      "id": "faq-018"
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "question": "Qual tela abre automaticamente após o login?",
+      "answer": "O perfil Superintendente / Coordenador abre diretamente na Área da Unidade, com acesso rápido às estatísticas, Permissões, + Novo Evento e Novo Aviso.",
+      "id": "faq-019"
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "question": "Como autorizar um professor a criar eventos e publicar avisos?",
+      "answer": "Na Área da Unidade, clique no botão Permissões no topo da tela, localize o professor desejado (ou use Marcar Todos), marque a permissão e clique em Salvar Permissões.",
+      "id": "faq-020"
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "question": "Gerencio mais de uma unidade. Como alternar entre elas?",
+      "answer": "Clique sobre o nome da unidade no topo da Área da Unidade para abrir o menu SUAS UNIDADES e selecione a escola desejada.",
+      "id": "faq-021"
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "question": "Como divulgar um evento ou aviso para os alunos da unidade?",
+      "answer": "Na Área da Unidade, clique em + Novo Evento (ou + Cadastrar Evento) para atividades, ou em Novo Aviso para comunicados no mural dos estudantes.",
+      "id": "faq-022"
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "question": "Como acessar minha área pessoal de trilhas e o Botão do Pânico?",
+      "answer": "Abra o menu lateral (canto superior esquerdo) e clique em Meu Aprendizado > Meu Acesso.",
+      "id": "faq-023"
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "question": "Como atualizar minha foto, redes sociais ou senha?",
+      "answer": "Clique na sua foto de perfil (canto superior direito) > Ver Perfil > aba Editar Dados. Após ajustar os campos, clique em Salvar Alterações.",
+      "id": "faq-024"
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "question": "Por que o Simulador de Entrevista e as Plataformas de Emprego aparecem neste perfil?",
+      "answer": "São ferramentas direcionadas principalmente aos alunos, disponibilizadas também à gestão e coordenação como apoio para conhecer o fluxo e orientar equipes e estudantes.",
+      "id": "faq-025"
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "question": "De onde vêm os dados exibidos no Dashboard (Relatório da fonte de talentos)?",
+      "answer": "Todos os indicadores, gráficos e rankings do Dashboard são provenientes da base de dados do LinkedIn (LinkedIn Talent Insights).",
+      "id": "faq-026"
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "question": "Qual é a tela inicial ao fazer login como Administrador?",
+      "answer": "O sistema abre diretamente no Dashboard Administrativo (Administração > Início Administrador), exibindo os 8 indicadores globais, o gráfico de crescimento e o resumo mensal.",
+      "id": "faq-027"
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "question": "Como auditar quem criou, editou ou excluiu algo na plataforma?",
+      "answer": "No topo direito do Dashboard Administrativo, clique em Logs de Auditoria. Use a busca, os filtros por tipo de evento e o botão Exportar Logs se precisar baixar o histórico.",
+      "id": "faq-028"
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "question": "Qual a diferença entre Formação e Trilha?",
+      "answer": "A Formação é um curso individual composto por seções e atividades (Vídeo, Material, Quiz, Relacionar, Sequência e Código). A Trilha agrupa uma ou mais Formações sob Eixos Temáticos com pesos definidos.",
+      "id": "faq-029"
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "question": "Como ajustar as perguntas e recomendações do Mapeamento de Carreira?",
+      "answer": "Acesse Administração > Mapeamento de Carreira para criar ou editar blocos, perguntas e o vínculo (match) de cada alternativa de resposta com os Eixos Temáticos e seus pesos.",
+      "id": "faq-030"
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "question": "Como aprovar um artigo que está com status Aguardando validação?",
+      "answer": "Acesse Administração > Gerenciar Artigos, filtre pelo status Aguardando validação, revise o conteúdo clicando em Visualizar e atualize o status na opção Editar.",
+      "id": "faq-031"
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "question": "Como alterar o perfil (Role), unidades ou permissões de um usuário?",
+      "answer": "Acesse Administração > Gerenciar Usuários, localize a conta pela busca ou filtros e clique em Editar para ajustar Role, Status, Pontos/XP, Permissões Especiais (Artigos/Empresas) e Unidades Vinculadas.",
+      "id": "faq-032"
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "question": "Como liberar ou revogar a edição de eventos e avisos para professores de uma unidade?",
+      "answer": "Acesse Área da Unidade, selecione a unidade desejada em SUAS UNIDADES, clique em Permissões no topo da tela, marque ou desmarque os docentes e clique em Salvar Permissões.",
+      "id": "faq-033"
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "question": "Qual a origem dos dados do Dashboard (Relatório da Fonte de Talentos)?",
+      "answer": "Os indicadores, gráficos e insights do Relatório da Fonte de Talentos utilizam a base de dados do LinkedIn (LinkedIn Talent Insights).",
+      "id": "faq-034"
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "question": "Para que serve o Botão do Pânico em Meu Acesso?",
+      "answer": "Exibe trilhas complementares sugeridas pela plataforma para o perfil do usuário (como soft skills e outras áreas transversais), separadas das trilhas principais de formação.",
+      "id": "faq-035"
+    }
+  ]
+}

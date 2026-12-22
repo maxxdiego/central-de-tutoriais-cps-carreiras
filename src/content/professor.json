@@ -1,0 +1,1157 @@
+{
+  "profile": "professor",
+  "label": "Professor",
+  "downloads": {
+    "docx": "manuais/Manual_CPS_Carreiras_Professor.docx",
+    "pdf": "manuais/Manual_CPS_Carreiras_Professor.pdf"
+  },
+  "pages": [
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "order": 1,
+      "group": "Primeiros Passos",
+      "slug": "login",
+      "route": "/professor/login",
+      "title": "Login e Acesso",
+      "summary": "A Página de Apresentação é a porta de entrada pública da plataforma CPS Carreiras. Nela, docentes, estudantes e unidades do Centro Paula Souza podem conhecer os objetivos do portal, acessar sua conta e alternar o tema visual entre claro e escuro.",
+      "videos": [
+        "aluno/aluno-02-login.mp4"
+      ],
+      "sections": [
+        {
+          "id": "p-gina-de-apresenta-o-da-plataforma",
+          "key": "1.",
+          "title": "Página de Apresentação da Plataforma",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A Página de Apresentação é a porta de entrada pública da plataforma CPS Carreiras. Nela, docentes, estudantes e unidades do Centro Paula Souza podem conhecer os objetivos do portal, acessar sua conta e alternar o tema visual entre claro e escuro."
+            }
+          ]
+        },
+        {
+          "id": "vis-o-geral-e-acesso-ao-portal",
+          "key": "1.1.",
+          "title": "Visão geral e acesso ao portal",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ao abrir o endereço https://plataformacarreiras.cps.sp.gov.br, você verá o banner principal com o título 'Seu futuro começa aqui.' e, no canto superior direito da barra roxa, o botão Entrar."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_01.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 1 — Página inicial pública da plataforma CPS Carreiras, destacando o botão Entrar."
+            },
+            {
+              "type": "paragraph",
+              "text": "Rolando a página para baixo, a seção de benefícios apresenta os principais pilares oferecidos pela plataforma, como trilhas de desenvolvimento, orientação profissional e conexão com oportunidades do mercado."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_02.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 2 — Visão geral dos recursos e benefícios apresentados na página inicial."
+            }
+          ]
+        },
+        {
+          "id": "alternar-entre-modo-claro-e-modo-escuro",
+          "key": "1.2.",
+          "title": "Alternar entre Modo Claro e Modo Escuro",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No canto superior direito da barra de navegação, ao lado do botão Entrar (ou da foto de perfil, após o login), há um ícone de sol/lua. Clique sobre ele sempre que desejar alternar a interface entre o tema claro e o tema escuro para maior conforto visual."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_03.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 3 — Botão de alternância de tema e visualização da plataforma em Modo Escuro."
+            }
+          ]
+        },
+        {
+          "id": "processo-de-login-e-sa-da-segura",
+          "key": "2.",
+          "title": "Processo de Login e Saída Segura",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O acesso ao perfil de Professor é feito com suas credenciais cadastradas na plataforma CPS Carreiras. Ao concluir o uso, especialmente em computadores compartilhados nas unidades de ensino, encerre sua sessão utilizando a opção Sair."
+            }
+          ]
+        },
+        {
+          "id": "como-acessar-sua-conta-docente",
+          "key": "2.1.",
+          "title": "Como acessar sua conta docente",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Clique em Entrar: na página inicial pública, clique no botão Entrar no canto superior direito.",
+                "Informe seu e-mail e senha: na janela 'Acesse sua conta', digite seu e-mail institucional (ex.: professor@cps.sp.gov.br) e sua senha.",
+                "Opcional — Lembrar-me: marque a caixa 'Lembrar-me' somente se estiver usando um dispositivo pessoal.",
+                "Clique no botão roxo Entrar: você será direcionado automaticamente para a Página Inicial do docente (/perfil)."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_04.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 4 — Janela 'Acesse sua conta' para autenticação na plataforma."
+            },
+            {
+              "type": "tip",
+              "text": "Recursos adicionais na tela de login • Esqueceu a senha?: link destinado à recuperação de acesso caso você não se lembre da sua senha atual. • E-mail Institucional: botão destinado à autenticação integrada com a conta institucional do Centro Paula Souza."
+            }
+          ]
+        },
+        {
+          "id": "como-sair-da-conta-com-seguran-a",
+          "key": "2.2.",
+          "title": "Como sair da conta com segurança",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Para encerrar sua sessão, clique sobre a sua foto de perfil no canto superior direito da barra roxa. No menu suspenso exibido com o seu nome, clique na opção em vermelho Sair."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_05.webp",
+              "width": 260,
+              "height": 275,
+              "caption": "Figura 5 — Menu do usuário no canto superior direito destacando a opção Sair."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "order": 2,
+      "group": "Primeiros Passos",
+      "slug": "perfil",
+      "route": "/professor/perfil",
+      "title": "Menu, Perfil e Página Inicial",
+      "summary": "Após o login, você acessa a Página Inicial do perfil Professor (que também pode ser aberta a qualquer momento pelo menu lateral em Meu Aprendizado > Meu Acesso). Esta área reúne seu progresso nas trilhas, eventos, avisos, empresas próximas e vínculos institucionais.",
+      "videos": [
+        "professor/professor-01-perfil.mp4",
+        "aluno/aluno-06-avatar.mp4"
+      ],
+      "sections": [
+        {
+          "id": "menu-lateral-e-p-gina-inicial-do-docente",
+          "key": "3.",
+          "title": "Menu Lateral e Página Inicial do Docente",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Após o login, você acessa a Página Inicial do perfil Professor (que também pode ser aberta a qualquer momento pelo menu lateral em Meu Aprendizado > Meu Acesso). Esta área reúne seu progresso nas trilhas, eventos, avisos, empresas próximas e vínculos institucionais."
+            }
+          ]
+        },
+        {
+          "id": "op-es-do-menu-lateral-do-professor",
+          "key": "3.1.",
+          "title": "Opções do menu lateral do Professor",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique no ícone de menu (três linhas horizontais) no canto superior esquerdo da barra roxa para abrir a navegação principal. O perfil Professor possui acesso às seguintes seções:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Início: retorna à página inicial pública da plataforma.",
+                "Notícias e Artigos: acesso aos conteúdos informativos e textos publicados no portal.",
+                "Meu Aprendizado: expande as opções Meu Acesso (página inicial do docente), Trilhas Formativas, Simulador de Entrevista, Plataformas de Emprego e Meus Certificados.",
+                "Área da Unidade: painel da unidade escolar com estatísticas, engajamento, ranking, cadastro de eventos e publicação de avisos.",
+                "Cadastrar Empresa: gerenciamento e cadastro de empresas parceiras vinculadas às unidades.",
+                "Dashboard: Relatório da fonte de talentos com indicadores de mercado baseados nos dados do LinkedIn."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_06.webp",
+              "width": 314,
+              "height": 363,
+              "caption": "Figura 6 — Menu lateral principal do perfil Professor (recolhido)."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_07.webp",
+              "width": 297,
+              "height": 556,
+              "caption": "Figura 7 — Menu lateral com o bloco 'Meu Aprendizado' expandido."
+            }
+          ]
+        },
+        {
+          "id": "cabe-alho-do-perfil-pontua-o-e-bot-o-do-p-nico",
+          "key": "3.2.",
+          "title": "Cabeçalho do perfil, pontuação e Botão do Pânico",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No topo da Página Inicial do Professor (/perfil), você encontra sua foto de perfil, nome completo, total de Pontos acumulados, o Botão do Pânico, o cartão do seu Avatar (com barra de XP e botão Alterar Avatar) e o atalho de Insígnias."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_08.webp",
+              "width": 1600,
+              "height": 716,
+              "caption": "Figura 8 — Cabeçalho da Página Inicial do Professor em Meu Aprendizado > Meu Acesso."
+            },
+            {
+              "type": "paragraph",
+              "text": "Logo abaixo do seu nome e da pontuação, ao lado da foto de perfil, fica localizado o Botão do Pânico. Ao clicar nele, a plataforma exibe trilhas específicas que merecem atenção imediata, sugeridas para o seu perfil com foco em competências complementares (como soft skills e temas transversais), de forma independente das trilhas regulares."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_09.webp",
+              "width": 650,
+              "height": 190,
+              "caption": "Figura 9 — Localização do Botão do Pânico no cabeçalho do perfil docente."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_10.webp",
+              "width": 1151,
+              "height": 638,
+              "caption": "Figura 10 — Janela 'Trilhas Específicas' aberta a partir do Botão do Pânico."
+            }
+          ]
+        },
+        {
+          "id": "minhas-trilhas-em-andamento-eventos-e-avisos",
+          "key": "3.3.",
+          "title": "Minhas Trilhas em Andamento, Eventos e Avisos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Logo abaixo do cabeçalho, a seção Minhas Trilhas em Andamento mostra os cursos que você já iniciou ou concluiu, exibindo o percentual de progresso e os botões Continuar ou Revisar Conteúdo. O cartão '+ Buscar Mais Trilhas' leva diretamente ao catálogo completo de formações."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_11.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 11 — Seção 'Minhas Trilhas em Andamento' na página inicial do professor."
+            },
+            {
+              "type": "paragraph",
+              "text": "Descendo a página, você acompanha a seção Eventos (com atividades da sua unidade, como hackathons e feiras de carreiras) e a seção Avisos e Comunicados, onde aparecem recados e prazos publicados pela unidade ou secretaria acadêmica."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_12.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 12 — Seção 'Eventos' exibindo as atividades programadas na unidade."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_13.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 13 — Seção 'Avisos e Comunicados' com informes da unidade."
+            }
+          ]
+        },
+        {
+          "id": "empresas-pr-ximas-a-voc-v-nculos-e-ins-gnias",
+          "key": "3.4.",
+          "title": "Empresas Próximas a Você, Vínculos e Insígnias",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na parte inferior da Página Inicial, a seção Empresas Próximas a Você permite pesquisar uma cidade, bairro ou endereço para visualizar no mapa interativo as empresas parceiras cadastradas na região, com seus dados de contato e endereço. Mais abaixo, a seção Vínculos lista as unidades do Centro Paula Souza às quais o docente está associado, seguida pelo resumo de Insígnias e Recompensas (Conquistas, Artigos e Pontos)."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_14.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 14 — Mapa interativo de 'Empresas Próximas a Você' e lista de empresas parceiras."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_15.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 15 — Seções 'Vínculos' institucionais e 'Insígnias e Recompensas' no rodapé da página inicial."
+            }
+          ]
+        },
+        {
+          "id": "gerenciamento-do-perfil-e-avatar",
+          "key": "4.",
+          "title": "Gerenciamento do Perfil e Avatar",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Você pode consultar seus dados cadastrais, atualizar informações pessoais, foto de perfil, links de redes sociais, senha de acesso e personalizar seu avatar gamificado diretamente na plataforma."
+            }
+          ]
+        },
+        {
+          "id": "abrir-e-visualizar-o-perfil",
+          "key": "4.1.",
+          "title": "Abrir e visualizar o perfil",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique na sua foto de perfil no canto superior direito da barra roxa e selecione Ver Perfil. A janela 'Meu Perfil' será aberta com duas abas: Editar Dados e Visualizar Perfil."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_16.webp",
+              "width": 1540,
+              "height": 749,
+              "caption": "Figura 16 — Menu da foto de perfil destacando a opção Ver Perfil."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_17.webp",
+              "width": 1537,
+              "height": 749,
+              "caption": "Figura 17 — Aba 'Visualizar Perfil' com resumo de dados e redes sociais cadastradas."
+            }
+          ]
+        },
+        {
+          "id": "editar-dados-foto-de-perfil-redes-sociais-e-senha",
+          "key": "4.2.",
+          "title": "Editar dados, foto de perfil, redes sociais e senha",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na aba Editar Dados, você pode atualizar seu Nome Completo, E-mail Pessoal e enviar uma nova Foto de Perfil (PNG, JPG ou GIF de até 5 MB). Campos institucionais bloqueados (como o E-mail Institucional e o CPF) permanecem protegidos contra edição manual."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_18.webp",
+              "width": 1538,
+              "height": 741,
+              "caption": "Figura 18 — Aba 'Editar Dados': informações básicas e upload de foto de perfil."
+            },
+            {
+              "type": "paragraph",
+              "text": "Rolando a janela para baixo, você pode cadastrar ou remover links das suas Redes Sociais (como LinkedIn, Instagram ou YouTube) e alterar sua senha de acesso. Ao concluir qualquer alteração, clique no botão roxo Salvar Alterações."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_19.webp",
+              "width": 1538,
+              "height": 741,
+              "caption": "Figura 19 — Cadastro de redes sociais, alteração de senha e botão Salvar Alterações."
+            }
+          ]
+        },
+        {
+          "id": "alterar-o-avatar",
+          "key": "4.3.",
+          "title": "Alterar o Avatar",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na Página Inicial do docente, dentro do cartão central do avatar, clique no botão roxo Alterar Avatar. Selecione o personagem desejado na janela de opções disponíveis e clique em Confirmar para aplicar a mudança imediatamente."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_20.webp",
+              "width": 1600,
+              "height": 716,
+              "caption": "Figura 20 — Botão 'Alterar Avatar' na página inicial."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_21.webp",
+              "width": 1028,
+              "height": 988,
+              "caption": "Figura 21 — Janela de seleção de avatar com o botão de confirmação destacado."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_22.webp",
+              "width": 1600,
+              "height": 716,
+              "caption": "Figura 22 — Novo avatar aplicado no cartão do perfil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "order": 3,
+      "group": "Gestão da Unidade e Parcerias",
+      "slug": "area-da-unidade",
+      "route": "/professor/area-da-unidade",
+      "title": "Área da Unidade, Eventos e Avisos",
+      "summary": "No menu lateral, a opção Área da Unidade oferece ao professor uma visão consolidada da sua escola (Etec ou Fatec), reunindo estatísticas em tempo real, gráfico de engajamento, ranking de estudantes, trilhas mais procuradas e ferramentas práticas para cadastrar eventos e publicar avisos diretamente para os alunos.",
+      "videos": [
+        "professor/professor-02-area-da-unidade-eventos-e-avisos.mp4"
+      ],
+      "sections": [
+        {
+          "id": "rea-da-unidade-indicadores-eventos-e-avisos",
+          "key": "8.",
+          "title": "Área da Unidade: Indicadores, Eventos e Avisos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No menu lateral, a opção Área da Unidade oferece ao professor uma visão consolidada da sua escola (Etec ou Fatec), reunindo estatísticas em tempo real, gráfico de engajamento, ranking de estudantes, trilhas mais procuradas e ferramentas práticas para cadastrar eventos e publicar avisos diretamente para os alunos."
+            },
+            {
+              "type": "tip",
+              "text": "Atenção: Permissões de Edição na Área da Unidade O perfil Professor só possui permissão de edição na Área da Unidade — como o gerenciamento e cadastro de Eventos (+ Novo Evento / + Cadastrar Evento) e a publicação de Avisos (Novo Aviso) — quando o Superintendente (ou Coordenador) da unidade conceder esse acesso na tela de Permissões de Edição. Caso os botões de criação não estejam disponíveis para você, solicite a liberação à gestão da sua unidade."
+            }
+          ]
+        },
+        {
+          "id": "estat-sticas-da-unidade-engajamento-e-ranking",
+          "key": "8.1.",
+          "title": "Estatísticas da Unidade, Engajamento e Ranking",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na parte superior da Área da Unidade, você visualiza o nome e endereço da unidade vinculada (com seletor caso atue em mais de uma unidade) e, quando autorizado pela gestão, dois botões de ação rápida à direita: + Novo Evento e Novo Aviso. Abaixo, o painel apresenta:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Estatísticas da Unidade: cartões com o total de Alunos Cadastrados e Professores Cadastrados na unidade.",
+                "Engajamento dos Alunos: gráfico mensal comparando Alunos Ativos, Trilhas Iniciadas e Trilhas Concluídas.",
+                "Alunos Mais Ativos: ranking dos estudantes com maior pontuação (XP) e número de trilhas concluídas, com link para 'Ver ranking completo'."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_43.webp",
+              "width": 1558,
+              "height": 1185,
+              "caption": "Figura 43 — Parte superior da Área da Unidade: ações rápidas, estatísticas, gráfico de engajamento e ranking de alunos."
+            }
+          ]
+        },
+        {
+          "id": "trocar-de-unidade",
+          "key": "8.2.",
+          "title": "Trocar de Unidade",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Docentes vinculados a mais de uma unidade do Centro Paula Souza podem alternar facilmente o painel exibido na Área da Unidade. Para isso, clique sobre o nome da unidade (ao lado da seta suspensa) no cabeçalho da Área da Unidade. O menu SUAS UNIDADES exibirá todas as escolas disponíveis, destacando com um ícone de seleção roxo a unidade atualmente ativa. Basta clicar na outra unidade desejada para carregar imediatamente seus indicadores, eventos e avisos."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_44.webp",
+              "width": 648,
+              "height": 273,
+              "caption": "Figura 44 — Menu suspenso 'SUAS UNIDADES' para alternar entre as unidades vinculadas ao professor."
+            }
+          ]
+        },
+        {
+          "id": "avisos-eventos-e-trilhas-mais-procuradas",
+          "key": "8.3.",
+          "title": "Avisos, Eventos e Trilhas Mais Procuradas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Rolando a página da Área da Unidade para baixo, você encontra os blocos de Avisos e Comunicados (com botão + Novo Aviso, quando autorizado), Eventos (com botão + Cadastrar Evento, quando autorizado) e o ranking de Trilhas Mais Procuradas pelos estudantes da unidade."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_45.webp",
+              "width": 1558,
+              "height": 1367,
+              "caption": "Figura 45 — Parte inferior da Área da Unidade: Avisos e Comunicados, Eventos e Trilhas Mais Procuradas."
+            }
+          ]
+        },
+        {
+          "id": "cadastrar-evento",
+          "key": "8.4.",
+          "title": "Cadastrar Evento",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Quando possuir permissão de edição concedida pelo Superintendente, você poderá divulgar palestras, feiras de profissões, hackathons ou oficinas da unidade clicando em + Novo Evento (no topo da página) ou em + Cadastrar Evento (na seção Eventos). Na janela 'Cadastrar Evento', preencha:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Imagem do Evento (opcional): arraste ou clique para enviar uma imagem de capa (JPG, PNG, WEBP ou GIF até 5 MB).",
+                "Título do Evento * e Descrição *: nome do evento e resumo das atividades.",
+                "Data * e Hora *: dia (dd/mm/aaaa) e horário de realização.",
+                "Local *: espaço físico (ex.: Auditório, Laboratório) ou link da sala virtual."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Ao finalizar, clique no botão roxo Cadastrar Evento para publicar a atividade para os estudantes da unidade."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_46.webp",
+              "width": 544,
+              "height": 709,
+              "caption": "Figura 46 — Janela 'Cadastrar Evento' na Área da Unidade."
+            }
+          ]
+        },
+        {
+          "id": "publicar-novo-aviso",
+          "key": "8.5.",
+          "title": "Publicar Novo Aviso",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Com a permissão de edição ativa, você também pode enviar comunicados importantes aos alunos (como prazos de inscrição, recados acadêmicos ou informes de estágio) clicando em Novo Aviso (no topo) ou em + Novo Aviso (na seção Avisos e Comunicados). Na janela 'Novo Aviso', preencha:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Título * e Autor *: assunto do comunicado e responsável pela publicação (ex.: nome do professor ou coordenação).",
+                "Data * e Mensagem *: data de referência e texto completo do aviso.",
+                "Tipo: selecione a classificação visual do comunicado entre Informativo, Atenção ou Sucesso."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Clique em Publicar Aviso para disponibilizar o recado imediatamente no mural dos estudantes."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_47.webp",
+              "width": 468,
+              "height": 679,
+              "caption": "Figura 47 — Janela 'Novo Aviso' na Área da Unidade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "order": 4,
+      "group": "Gestão da Unidade e Parcerias",
+      "slug": "empresas",
+      "route": "/professor/empresas",
+      "title": "Cadastrar Empresa",
+      "summary": "Pelo item Cadastrar Empresa no menu lateral, o professor acessa a tela 'Cadastro de Empresas', destinada a consultar, cadastrar, editar e gerenciar empresas parceiras ligadas às unidades do Centro Paula Souza.",
+      "videos": [
+        "professor/professor-03-cadastro-de-empresas.mp4"
+      ],
+      "sections": [
+        {
+          "id": "cadastro-de-empresas-parceiras",
+          "key": "9.",
+          "title": "Cadastro de Empresas Parceiras",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pelo item Cadastrar Empresa no menu lateral, o professor acessa a tela 'Cadastro de Empresas', destinada a consultar, cadastrar, editar e gerenciar empresas parceiras ligadas às unidades do Centro Paula Souza."
+            }
+          ]
+        },
+        {
+          "id": "pesquisar-filtrar-e-gerenciar-empresas",
+          "key": "9.1.",
+          "title": "Pesquisar, filtrar e gerenciar empresas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A tela principal exibe o total de empresas cadastradas, o botão roxo + Nova Empresa e uma barra completa de filtros: busca por nome, cidade ou representante; filtro por unidade ('Todas as unidades'); filtro de acesso ('Todos os acessos'); ordenação por nome; e o botão Limpar."
+            },
+            {
+              "type": "paragraph",
+              "text": "Cada empresa é apresentada em um cartão contendo a identificação de acesso ao sistema (por exemplo, 'Sem acesso'), endereço resumido, telefone, celular, unidade vinculada e três botões de ação: Ver, Editar e Excluir."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_48.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 48 — Tela 'Cadastro de Empresas' com filtros, cartões de empresas e botão '+ Nova Empresa' destacado."
+            }
+          ]
+        },
+        {
+          "id": "visualizar-detalhes-da-empresa",
+          "key": "9.2.",
+          "title": "Visualizar detalhes da empresa",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ao clicar em Ver em qualquer cartão, uma janela detalhada exibe as seções DADOS DA EMPRESA (nome, telefone, celular e unidade vinculada) e ENDEREÇO (rua, número, bairro, cidade/estado, CEP e coordenadas geográficas), com atalho direto para Editar ou Fechar."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_49.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 49 — Janela de visualização dos detalhes completos de uma empresa parceira."
+            }
+          ]
+        },
+        {
+          "id": "cadastrar-uma-nova-empresa",
+          "key": "9.3.",
+          "title": "Cadastrar uma Nova Empresa",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique no botão + Nova Empresa no canto superior direito para abrir o formulário de cadastro, organizado em três abas:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Dados Básicos: permite adicionar o logotipo da empresa (clicando no ícone de câmera) e preencher os campos obrigatórios Nome da Empresa *, E-mail da Empresa * e Unidade *.",
+                "Endereço: registra CEP, Rua, Número, Bairro, Cidade, Estado e as coordenadas de Latitude e Longitude (utilizadas para posicionar a empresa no mapa de Empresas Próximas).",
+                "Acesso ao Sistema: possui o interruptor 'Acesso ao Sistema' para definir se a empresa terá credenciais próprias de login na plataforma. Quando ativado, libera os campos de credenciais."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Após revisar as informações nas abas, clique no botão roxo Criar Empresa para concluir o cadastro."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_50.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 50 — Modal 'Nova Empresa': aba Dados Básicos."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_51.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 51 — Modal 'Nova Empresa': aba Endereço."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_52.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 52 — Modal 'Nova Empresa': aba Acesso ao Sistema."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "order": 5,
+      "group": "Inteligência de Mercado",
+      "slug": "dashboard-talentos",
+      "route": "/professor/dashboard-talentos",
+      "title": "Dashboard da Fonte de Talentos",
+      "summary": "Acessado pelo item Dashboard no menu lateral, o Relatório da fonte de talentos é um painel estratégico de inteligência de mercado. Todos os indicadores, gráficos e rankings exibidos neste painel são alimentados pela base de dados do LinkedIn (LinkedIn Talent Insights), oferecendo ao docente uma visão atualizada das competências, demandas de vagas, setores, empregadores e tendências profissionais.",
+      "videos": [
+        "compartilhados/geral-01-dashboard-fonte-de-talentos.mp4"
+      ],
+      "sections": [
+        {
+          "id": "dashboard-relat-rio-da-fonte-de-talentos",
+          "key": "10.",
+          "title": "Dashboard: Relatório da Fonte de Talentos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acessado pelo item Dashboard no menu lateral, o Relatório da fonte de talentos é um painel estratégico de inteligência de mercado. Todos os indicadores, gráficos e rankings exibidos neste painel são alimentados pela base de dados do LinkedIn (LinkedIn Talent Insights), oferecendo ao docente uma visão atualizada das competências, demandas de vagas, setores, empregadores e tendências profissionais."
+            },
+            {
+              "type": "tip",
+              "text": "Origem dos dados e navegação Os números apresentados no Dashboard têm como fonte oficial a base do LinkedIn (indicada no rodapé do menu lateral como 'Fonte: LinkedIn Talent Insights' com a data de atualização). Utilize o campo 'Buscar em todo o dashboard...' no topo para filtrar informações rapidamente e o menu lateral MÓDULOS à esquerda para alternar entre as 9 visões analíticas."
+            }
+          ]
+        },
+        {
+          "id": "vis-o-geral-indicadores-principais-e-insights-autom-ticos",
+          "key": "10.1.",
+          "title": "Visão Geral: Indicadores Principais e Insights Automáticos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O módulo Visão Geral reúne o resumo executivo do relatório: cabeçalho com os filtros ativos (escopo, país e data), oito Indicadores Principais (Competências Mapeadas, Anúncios de Vaga, Profissionais Mapeados, Média Gap de Gênero, Empresas Principais, Setores, Instituições de Ensino e Áreas de Estudo) e o bloco de Insights Automáticos destacando automaticamente o maior gap, competências emergentes, setores em alta e índices de desigualdade."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_53.webp",
+              "width": 1558,
+              "height": 1114,
+              "caption": "Figura 53 — Cabeçalho do Relatório da fonte de talentos, barra de busca e Indicadores Principais."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_54.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 54 — Insights Automáticos, Top Competências por Profissionais e Maior Demanda por Vagas."
+            },
+            {
+              "type": "paragraph",
+              "text": "Rolando a Visão Geral até a base, o painel exibe também a Distribuição por Formação (Nível Técnico, Doutorado, Bacharelado, MBA e Mestrado), os Top Cargos mais comuns no mercado e o quadro de Mudanças de Localidade (saldo de ganhos e perdas de profissionais por região)."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_55.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 55 — Distribuição por Formação, Top Cargos e Mudanças de Localidade na Visão Geral."
+            }
+          ]
+        },
+        {
+          "id": "compet-ncias-e-demanda",
+          "key": "10.2.",
+          "title": "Competências e Demanda",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No módulo Competências, você pode pesquisar uma habilidade específica e alternar a métrica entre Profissionais, Vagas, Talentos ou % Total. A tela compara lado a lado as Competências Comuns (ranking filtrável e ordenável) e as Competências Emergentes (habilidades com maior crescimento percentual em 1 ano)."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_56.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 56 — Módulo 'Competências': Competências Comuns e Competências Emergentes."
+            },
+            {
+              "type": "paragraph",
+              "text": "No módulo Demanda, o painel evidencia a pressão de contratação por área por meio de dois gráficos complementares: Áreas com Maior Volume de Contratações e Demanda Bruta por Vagas."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_57.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 57 — Módulo 'Demanda': volume de contratações e demanda bruta por vagas."
+            }
+          ]
+        },
+        {
+          "id": "g-nero-setores-e-localidades",
+          "key": "10.3.",
+          "title": "Gênero, Setores e Localidades",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O módulo Gênero apresenta a Distribuição Geral por Gênero (percentuais Feminino e Masculino) em gráfico de rosca. O módulo Setores permite filtrar os segmentos por intensidade de demanda (Todas, Muito alta, Alta, Moderada e Nível baixo), exibindo número de profissionais, vagas, variação e distribuição por gênero em cada setor. Já o módulo Localidades consolida os dados regionais com tabela comparativa e ranking de Top Localidades."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_58.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 58 — Módulo 'Gênero': distribuição geral por gênero."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_59.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 59 — Módulo 'Setores': filtros por demanda e análise comparativa por setor."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_60.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 60 — Módulo 'Localidades': dados regionais e Top Localidades."
+            }
+          ]
+        },
+        {
+          "id": "empresas-e-educa-o",
+          "key": "10.4.",
+          "title": "Empresas e Educação",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O módulo Empresas destaca os Principais Empregadores (com volume de profissionais, vagas abertas, taxa de crescimento e rotatividade), além dos gráficos de Profissionais por Empresa e Rotatividade por Empresa (%). O módulo Educação relaciona as principais Instituições de Ensino (universidades e escolas técnicas, com profissionais, recém-formados e contratações) e o ranking de Áreas de Estudo mais representativas."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_61.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 61 — Módulo 'Empresas': principais empregadores, profissionais e rotatividade."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_62.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 62 — Módulo 'Educação': Instituições de Ensino e Áreas de Estudo."
+            }
+          ]
+        },
+        {
+          "id": "propostas-de-valor",
+          "key": "10.5.",
+          "title": "Propostas de Valor",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O módulo Propostas revela o que os profissionais mais valorizam no mercado de trabalho (como remuneração e benefícios, equilíbrio entre vida pessoal e trabalho e horário flexível), trazendo o gráfico Consenso — Top 3 e o quadro Análise com a interpretação automática das principais prioridades e tendências."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_63.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 63 — Módulo 'Propostas': Propostas de Valor, Consenso Top 3 e interpretação dos dados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "order": 6,
+      "group": "Aperfeiçoamento e Apoio",
+      "slug": "trilhas",
+      "route": "/professor/trilhas",
+      "title": "Trilhas Formativas e Quiz",
+      "summary": "Acesse Meu Aprendizado > Trilhas Formativas no menu lateral. Na página 'Encontre Sua Próxima Trilha', utilize a barra de busca para pesquisar pelo título da formação ou clique nos filtros de Eixos Temáticos (como Ambiente e Saúde, Controle e Processos Industriais, Informação e Comunicação, Infraestrutura, Produção Industrial, Desenvolvimento Educacional e Social, entre outros).",
+      "videos": [
+        "aluno/aluno-07-trilhas-formativas.mp4",
+        "aluno/aluno-08-buscando-e-iniciando-trilha.mp4",
+        "aluno/aluno-09-respondendo-quiz.mp4"
+      ],
+      "sections": [
+        {
+          "id": "buscar-e-filtrar-trilhas-formativas",
+          "key": "5.1.",
+          "title": "Buscar e filtrar Trilhas Formativas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Meu Aprendizado > Trilhas Formativas no menu lateral. Na página 'Encontre Sua Próxima Trilha', utilize a barra de busca para pesquisar pelo título da formação ou clique nos filtros de Eixos Temáticos (como Ambiente e Saúde, Controle e Processos Industriais, Informação e Comunicação, Infraestrutura, Produção Industrial, Desenvolvimento Educacional e Social, entre outros)."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_23.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 23 — Catálogo de Trilhas Formativas com barra de busca e filtros por Eixos Temáticos."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_24.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 24 — Cartões de trilhas disponíveis com carga horária estimada e botões Detalhes e Iniciar."
+            }
+          ]
+        },
+        {
+          "id": "visualizar-detalhes-da-trilha-e-assistir-s-videoaulas",
+          "key": "5.2.",
+          "title": "Visualizar detalhes da trilha e assistir às videoaulas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique em Detalhes em qualquer trilha para consultar a descrição completa, a carga horária e a estrutura de módulos antes de começar. Para iniciar o estudo, clique em Iniciar Trilha (ou Iniciar diretamente no cartão). Na tela de aula, o player de vídeo ocupa a área principal e o menu à direita lista as seções, aulas e atividades de avaliação."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_25.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 25 — Janela de detalhes da trilha com botão para iniciar a formação."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_26.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 26 — Player de videoaula e navegação lateral pelas seções da trilha."
+            }
+          ]
+        },
+        {
+          "id": "responder-ao-quiz-e-concluir-se-es",
+          "key": "5.3.",
+          "title": "Responder ao Quiz e concluir seções",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ao finalizar os vídeos de uma seção, clique no item Quiz na barra lateral para testar seus conhecimentos. Selecione a alternativa correta em cada questão e confirme sua resposta. Ao término do questionário, a plataforma exibe o resumo de desempenho e marca a seção como concluída."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_27.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 27 — Acesso ao Quiz no menu lateral da trilha."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_28.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 28 — Tela de questão do Quiz com alternativa respondida."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_29.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 29 — Resumo de finalização do Quiz."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_30.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 30 — Confirmação de seção concluída na trilha."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "order": 7,
+      "group": "Aperfeiçoamento e Apoio",
+      "slug": "certificados",
+      "route": "/professor/certificados",
+      "title": "Meus Certificados",
+      "summary": "Pelo menu lateral em Meu Aprendizado > Meus Certificados, o docente consulta e gerencia todos os certificados conquistados após a conclusão das trilhas formativas na plataforma. Enquanto nenhuma formação elegível tiver sido concluída, a tela permanece vazia aguardando a emissão dos primeiros certificados.",
+      "videos": [
+        "aluno/aluno-10-meus-certificados.mp4"
+      ],
+      "sections": [
+        {
+          "id": "meus-certificados",
+          "key": "5.4.",
+          "title": "Meus Certificados",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pelo menu lateral em Meu Aprendizado > Meus Certificados, o docente consulta e gerencia todos os certificados conquistados após a conclusão das trilhas formativas na plataforma. Enquanto nenhuma formação elegível tiver sido concluída, a tela permanece vazia aguardando a emissão dos primeiros certificados."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_31.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 31 — Tela 'Meus Certificados' para consulta de certificações obtidas nas trilhas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "order": 8,
+      "group": "Aperfeiçoamento e Apoio",
+      "slug": "simulador",
+      "route": "/professor/simulador",
+      "title": "Simulador de Entrevistas e Libras",
+      "summary": "Acessado em Meu Aprendizado > Simulador de Entrevista, o simulador conduz uma entrevista interativa por chat com inteligência artificial. O docente pode testar o fluxo clicando em Começar Entrevista, responder às perguntas de simulação e, ao final, analisar o relatório gerado com pontuação geral, avaliação por dimensões e plano de melhoria.",
+      "videos": [
+        "aluno/aluno-11-simulador-de-entrevistas.mp4",
+        "aluno/aluno-12-simulador-de-entrevistas-libras.mp4"
+      ],
+      "sections": [
+        {
+          "id": "simulador-de-entrevista-com-ia",
+          "key": "6.1.",
+          "title": "Simulador de Entrevista com IA",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acessado em Meu Aprendizado > Simulador de Entrevista, o simulador conduz uma entrevista interativa por chat com inteligência artificial. O docente pode testar o fluxo clicando em Começar Entrevista, responder às perguntas de simulação e, ao final, analisar o relatório gerado com pontuação geral, avaliação por dimensões e plano de melhoria."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_32.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 32 — Tela de abertura do Simulador de Entrevista com botão para iniciar."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_33.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 33 — Interação por chat durante a simulação de entrevista."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_34.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 34 — Relatório de feedback com pontuação geral da entrevista simulada."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_35.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 35 — Avaliação detalhada por competências e dimensões."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_36.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 36 — Plano de melhoria sugerido pela plataforma ao final da simulação."
+            }
+          ]
+        },
+        {
+          "id": "acessibilidade-em-libras-vlibras",
+          "key": "6.2.",
+          "title": "Acessibilidade em Libras (VLibras)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Em diversas telas da plataforma, o botão azul do VLibras permanece fixo na lateral direita. Ao clicá-lo, um intérprete virtual traduz os textos selecionados para a Língua Brasileira de Sinais (Libras), recurso importante tanto para uso próprio quanto para orientar estudantes surdos ou com deficiência auditiva."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_37.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 37 — Botão flutuante do VLibras na lateral direita da interface."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_38.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 38 — Janela do intérprete virtual VLibras traduzindo o conteúdo da tela."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "order": 9,
+      "group": "Aperfeiçoamento e Apoio",
+      "slug": "plataformas-emprego",
+      "route": "/professor/plataformas-emprego",
+      "title": "Plataformas de Emprego",
+      "summary": "Acessada em Meu Aprendizado > Plataformas de Emprego, esta página reúne atalhos diretos para seis portais externos de vagas e estágios, acompanhados de um bloco expansível com dicas práticas para construir um bom currículo e perfil profissional. O docente pode consultar e indicar esses recursos aos alunos em atividades de orientação de carreira.",
+      "videos": [
+        "aluno/aluno-13-plataformas-de-emprego.mp4"
+      ],
+      "sections": [
+        {
+          "id": "plataformas-de-emprego",
+          "key": "6.3.",
+          "title": "Plataformas de Emprego",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acessada em Meu Aprendizado > Plataformas de Emprego, esta página reúne atalhos diretos para seis portais externos de vagas e estágios, acompanhados de um bloco expansível com dicas práticas para construir um bom currículo e perfil profissional. O docente pode consultar e indicar esses recursos aos alunos em atividades de orientação de carreira."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_39.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 39 — Diretório de Plataformas de Emprego parceiras e portais externos."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_40.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 40 — Dicas práticas para melhorar o perfil profissional nas plataformas de vagas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "professor",
+      "profileLabel": "Professor",
+      "order": 10,
+      "group": "Conteúdo",
+      "slug": "noticias-e-artigos",
+      "route": "/professor/noticias-e-artigos",
+      "title": "Notícias e Artigos",
+      "summary": "As seções Notícias e Artigos, acessíveis diretamente pelo menu lateral, mantêm o corpo docente atualizado sobre novidades da plataforma, oportunidades, eventos e temas relevantes sobre educação, tecnologia e mundo do trabalho.",
+      "videos": [
+        "aluno/aluno-14-noticias-e-artigos.mp4"
+      ],
+      "sections": [
+        {
+          "id": "not-cias-e-artigos",
+          "key": "7.",
+          "title": "Notícias e Artigos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "As seções Notícias e Artigos, acessíveis diretamente pelo menu lateral, mantêm o corpo docente atualizado sobre novidades da plataforma, oportunidades, eventos e temas relevantes sobre educação, tecnologia e mundo do trabalho."
+            }
+          ]
+        },
+        {
+          "id": "not-cias",
+          "key": "7.1.",
+          "title": "Notícias",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A tela Notícias concentra comunicados, lançamentos de trilhas, feiras de oportunidades e parcerias do Centro Paula Souza. Utilize a barra de busca ('Buscar notícias...') ou os filtros por categoria (Carreira, Educação, Eventos, Pesquisa e Tecnologia) para localizar rapidamente publicações de interesse e clique em 'Ler mais' para abrir o texto completo."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_41.webp",
+              "width": 1558,
+              "height": 983,
+              "caption": "Figura 41 — Tela 'Notícias' com campo de pesquisa, filtros por categoria e listagem de publicações."
+            }
+          ]
+        },
+        {
+          "id": "artigos",
+          "key": "7.2.",
+          "title": "Artigos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A tela Artigos tem como objetivo disponibilizar leituras aprofundadas sobre desenvolvimento profissional, rotina de estudos, competências socioemocionais e tendências tecnológicas, servindo tanto para atualização docente quanto como material de indicação em sala de aula."
+            },
+            {
+              "type": "image",
+              "src": "images/professor/professor_fig_42.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 42 — Tela 'Artigos' com busca, filtros e cartões de leitura."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1371 @@
+{
+  "profile": "administrador",
+  "label": "Administrador",
+  "downloads": {
+    "docx": "manuais/Manual_CPS_Carreiras_Administrador.docx",
+    "pdf": "manuais/Manual_CPS_Carreiras_Administrador.pdf"
+  },
+  "pages": [
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 1,
+      "group": "Painel Global",
+      "slug": "dashboard",
+      "route": "/administrador/dashboard",
+      "title": "Dashboard Administrativo e Logs",
+      "summary": "A Página de Apresentação do CPS Carreiras apresenta os objetivos da plataforma e dá acesso imediato ao portal institucional. Pelo menu superior, qualquer usuário pode alternar entre o Modo Claro e o Modo Escuro ou clicar em Entrar para autenticar sua conta administrativa.",
+      "videos": [
+        "administrador/administrador-01-dashboard-e-logs.mp4"
+      ],
+      "sections": [
+        {
+          "id": "p-gina-de-apresenta-o-da-plataforma",
+          "key": "1.",
+          "title": "Página de Apresentação da Plataforma",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A Página de Apresentação do CPS Carreiras apresenta os objetivos da plataforma e dá acesso imediato ao portal institucional. Pelo menu superior, qualquer usuário pode alternar entre o Modo Claro e o Modo Escuro ou clicar em Entrar para autenticar sua conta administrativa."
+            }
+          ]
+        },
+        {
+          "id": "tela-inicial-p-blica-e-altern-ncia-de-tema",
+          "key": "1.1.",
+          "title": "Tela inicial pública e alternância de tema",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse o endereço oficial https://plataformacarreiras.cps.sp.gov.br em seu navegador:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "No topo direito, clique no ícone de sol/lua para alternar entre o Modo Claro e o Modo Escuro conforme sua preferência visual.",
+                "Clique no botão Entrar (topo direito) para abrir a janela de autenticação."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_01.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 1 — Página de Apresentação do CPS Carreiras com destaque no botão Entrar."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_02.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 2 — Alternância para o Modo Escuro no cabeçalho superior da plataforma."
+            }
+          ]
+        },
+        {
+          "id": "processo-de-login-e-sa-da-segura",
+          "key": "2.",
+          "title": "Processo de Login e Saída Segura",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O acesso ao perfil de Administrador utiliza credenciais institucionais com privilégios globais sobre toda a plataforma. Logo após o login, o sistema direciona automaticamente o Administrador para o Dashboard Administrativo."
+            }
+          ]
+        },
+        {
+          "id": "acesso-conta-administrativa",
+          "key": "2.1.",
+          "title": "Acesso à conta administrativa",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Informe seu e-mail institucional administrativo (ex.: admin@cps.sp.gov.br) e sua senha de acesso.",
+                "Marque Lembrar-me apenas em dispositivos de uso pessoal e seguro.",
+                "Clique em Entrar para acessar o Dashboard Administrativo.",
+                "Esqueceu a senha?:link utilizado para iniciar a recuperação e redefinição da senha em caso de perda ou esquecimento.",
+                "E-mail Institucional:botão para autenticação integrada diretamente com a conta corporativa Microsoft do Centro Paula Souza."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_03.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 3 — Janela Acesse sua conta preenchida com o e-mail do perfil Administrador."
+            }
+          ]
+        },
+        {
+          "id": "sa-da-segura-logout",
+          "key": "2.2.",
+          "title": "Saída segura (Logout)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Por se tratar de um perfil com amplos poderes de edição e exclusão de registros, recomenda-se sempre encerrar a sessão ao concluir as atividades administrativas:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Clique no ícone do perfil no canto superior direito da barra roxa.",
+                "No menu suspenso exibido abaixo do nome Administrador, clique em Sair."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_04.webp",
+              "width": 260,
+              "height": 275,
+              "caption": "Figura 4 — Menu suspenso do perfil Administrador com destaque na opção Sair."
+            }
+          ]
+        },
+        {
+          "id": "menu-lateral-e-dashboard-administrativo",
+          "key": "3.",
+          "title": "Menu Lateral e Dashboard Administrativo",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O perfil de Administrador reúne todas as funcionalidades disponíveis ao Superintendente/Coordenador e adiciona o grupo exclusivo Administração no menu lateral, que concentra os módulos de governança e manutenção da plataforma."
+            }
+          ]
+        },
+        {
+          "id": "navega-o-pelo-menu-lateral",
+          "key": "3.1.",
+          "title": "Navegação pelo Menu Lateral",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique no ícone de menu (três barras horizontais no canto superior esquerdo) para abrir o painel de navegação:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Notícias e Artigos:acesso à visualização pública dos conteúdos editoriais da plataforma.",
+                "Meu Aprendizado:menu expansível com Meu Acesso, Trilhas Formativas, Simulador de Entrevista, Plataformas de Emprego e Meus Certificados.",
+                "Área da Unidade:painel de indicadores, eventos, avisos e permissões de edição da unidade selecionada.",
+                "Dashboard:Relatório da Fonte de Talentos alimentado pela base de dados do LinkedIn.",
+                "Administração (exclusivo do Administrador):expande os módulos de gestão do sistema — Início Administrador, Gerenciar Formações, Gerenciar Trilhas, Mapeamento de Carreira, Gerenciar Avatares, Gerenciar Insígnias, Gerenciar Notícias, Gerenciar Artigos, Gerenciar Unidades, Gerenciar Empresas e Gerenciar Usuários."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_05.webp",
+              "width": 1539,
+              "height": 748,
+              "caption": "Figura 5 — Menu lateral aberto exibindo a seção Administração expandida com todas as opções de gerenciamento."
+            }
+          ]
+        },
+        {
+          "id": "dashboard-administrativo-in-cio-administrador",
+          "key": "3.2.",
+          "title": "Dashboard Administrativo (Início Administrador)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O Dashboard Administrativo é a tela inicial do Administrador e oferece uma visão consolidada da saúde, do volume de cadastros e do crescimento mensal do CPS Carreiras."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Cabeçalho:exibe a identificação do perfil Administrador, o horário da última atualização dos dados e o botão Logs de Auditoria.",
+                "Estatísticas do Sistema:apresenta 8 cartões com os totais consolidados da plataforma — Total de Alunos, Total de Professores, Total de Diretores (Superintendentes), Unidades Cadastradas, Empresas Cadastradas, Trilhas Criadas, Formações Disponíveis e Artigos Publicados. Ao passar o cursor sobre um cartão, é possível clicar em Ver detalhes para navegar diretamente ao módulo correspondente."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_06.webp",
+              "width": 1558,
+              "height": 608,
+              "caption": "Figura 6 — Parte superior do Dashboard Administrativo com o botão Logs de Auditoria e os 8 cartões de Estatísticas do Sistema (dados ilustrativos)."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Crescimento da Plataforma:gráfico de linhas que acompanha a evolução mensal de Alunos Cadastrados, Empresas, Professores e Trilhas Criadas ao longo do ano selecionado.",
+                "Resumo do Sistema:cartões laterais com os indicadores de movimentação mensal — Novos Cadastros (Mês), Trilhas Concluídas, Empresas Parceiras e Insígnias Conquistadas."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_07.webp",
+              "width": 1558,
+              "height": 505,
+              "caption": "Figura 7 — Parte inferior do Dashboard Administrativo exibindo o gráfico Crescimento da Plataforma e o Resumo do Sistema (dados ilustrativos)."
+            }
+          ]
+        },
+        {
+          "id": "logs-de-auditoria",
+          "key": "3.3.",
+          "title": "Logs de Auditoria",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Para rastrear ações relevantes executadas na plataforma (criação de registros, edições, exclusões, acessos e ocorrências técnicas), clique em Logs de Auditoria no canto superior direito do Dashboard Administrativo."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Campo de busca:pesquise registros por ação, nome do usuário ou módulo.",
+                "Filtros rápidos:filtre a linha do tempo por Todos, Criação, Atualização, Exclusão, Login ou Erros.",
+                "Lista de eventos:cada linha exibe o título da ação, a descrição resumida, o usuário responsável, o módulo afetado e a data/hora exata.",
+                "Exportar Logs:clique no botão roxo no rodapé da janela para baixar os registros de auditoria para análise externa ou arquivamento."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_08.webp",
+              "width": 841,
+              "height": 689,
+              "caption": "Figura 8 — Janela Logs de Auditoria com campo de busca, filtros por categoria e botão Exportar Logs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 2,
+      "group": "Conteúdo Formativo",
+      "slug": "formacoes",
+      "route": "/administrador/formacoes",
+      "title": "Gerenciar Formações",
+      "summary": "Acesse Administração > Gerenciar Formações para consultar, filtrar, editar, excluir ou criar novas formações disponíveis na plataforma.",
+      "videos": [
+        "administrador/administrador-02-gerenciar-formacoes.mp4"
+      ],
+      "sections": [
+        {
+          "id": "gerenciar-forma-es",
+          "key": "4.1.",
+          "title": "Gerenciar Formações",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Administração > Gerenciar Formações para consultar, filtrar, editar, excluir ou criar novas formações disponíveis na plataforma."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Busca e filtros:localize formações por título ou descrição e filtre por nível (Todos os níveis) ou status de publicação (Todos os status).",
+                "Cartões de formação:exibem o status (Publicada ou rascunho), o nível de dificuldade (ex.: Intermediário), o título, a descrição, a carga horária, o XP total e os botões Editar e Excluir."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_09.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 9 — Tela Gerenciamento de Formações com barra de busca, filtros e listagem de formações cadastradas."
+            },
+            {
+              "type": "paragraph",
+              "text": "Para cadastrar uma nova formação, clique em + Nova Formação. O formulário é dividido em duas abas:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Aba Informações Gerais:preencha Título*, Descrição*, Nível* (Iniciante, Intermediário ou Avançado), Tempo Estimado (em horas), XP Total, marque se deseja Publicar formação imediatamente e envie a Thumbnail da Formação (JPG ou PNG até 5 MB; dimensão recomendada 1280×720)."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_10.webp",
+              "width": 855,
+              "height": 683,
+              "caption": "Figura 10 — Modal Nova Formação — aba Informações Gerais com dados básicos e upload da imagem de capa."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Aba Conteúdo do Curso:organiza a estrutura pedagógica em seções sequenciais. Clique em + Adicionar Seção para criar novos módulos do curso."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_11.webp",
+              "width": 1059,
+              "height": 641,
+              "caption": "Figura 11 — Modal Nova Formação — aba Conteúdo do Curso para estruturar as seções da formação."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Dentro de cada seção criada, defina a pontuação (XP e Pontos) e adicione atividades usando os 6 formatos suportados: Vídeo, Material, Quiz, Relacionar, Sequência e Código. Ao concluir, clique em Salvar Formação."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_12.webp",
+              "width": 1059,
+              "height": 615,
+              "caption": "Figura 12 — Seção criada em Conteúdo do Curso exibindo os 6 tipos de atividade disponíveis (Vídeo, Material, Quiz, Relacionar, Sequência e Código)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 3,
+      "group": "Conteúdo Formativo",
+      "slug": "trilhas",
+      "route": "/administrador/trilhas",
+      "title": "Gerenciar Trilhas",
+      "summary": "Acesse Administração > Gerenciar Trilhas para montar trilhas de aprendizagem combinando múltiplas formações e associando-as aos eixos temáticos da plataforma.",
+      "videos": [
+        "administrador/administrador-03-gerenciar-trilhas.mp4"
+      ],
+      "sections": [
+        {
+          "id": "gerenciar-trilhas",
+          "key": "4.2.",
+          "title": "Gerenciar Trilhas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Administração > Gerenciar Trilhas para montar trilhas de aprendizagem combinando múltiplas formações e associando-as aos eixos temáticos da plataforma."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Na listagem principal, utilize a barra Buscar trilhas... para localizar trilhas existentes e clique em Editar ou no ícone de lixeira para gerenciar cada cartão."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_13.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 13 — Tela Gerenciamento de Trilhas com busca, botão + Nova Trilha e cartões das trilhas cadastradas."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ao clicar em + Nova Trilha, preencha as três abas do formulário:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Aba Informações:informe o Título da Trilha*, o Tipo* (ex.: Padrão), se a trilha deve Gerar certificado* (Sim/Não), a Descrição* e a Imagem da Trilha (JPG ou PNG até 5 MB; dimensão recomendada 1280×720). O quadro Resumo da Trilha atualiza automaticamente a quantidade de formações, eixos e horas totais."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_14.webp",
+              "width": 957,
+              "height": 689,
+              "caption": "Figura 14 — Modal Nova Trilha — aba Informações com metadados, certificado e upload de imagem."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Aba Formações:utilize a busca para filtrar as formações cadastradas e clique sobre cada item desejado para incluí-lo na trilha."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_15.webp",
+              "width": 855,
+              "height": 689,
+              "caption": "Figura 15 — Modal Nova Trilha — aba Formações para selecionar os cursos que compõem a trilha."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Aba Eixos:selecione um ou mais Eixos Disponíveis e atribua um peso numérico inteiro (ex.: 1, 5, 10, 100) indicando a relevância de cada eixo para a trilha. Finalize clicando em Salvar Trilha."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_16.webp",
+              "width": 855,
+              "height": 689,
+              "caption": "Figura 16 — Modal Nova Trilha — aba Eixos para vincular eixos temáticos e definir seus pesos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 4,
+      "group": "Conteúdo Formativo",
+      "slug": "mapeamento",
+      "route": "/administrador/mapeamento",
+      "title": "Mapeamento de Carreira",
+      "summary": "Acesse Administração > Mapeamento de Carreira para configurar os blocos, as perguntas e os critérios de afinidade por eixo do questionário vocacional que orienta os estudantes na plataforma.",
+      "videos": [
+        "administrador/administrador-04-mapeamento-de-carreira.mp4"
+      ],
+      "sections": [
+        {
+          "id": "gerenciar-mapeamento-de-carreira",
+          "key": "4.3.",
+          "title": "Gerenciar Mapeamento de Carreira",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Administração > Mapeamento de Carreira para configurar os blocos, as perguntas e os critérios de afinidade por eixo do questionário vocacional que orienta os estudantes na plataforma."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Tela principal:lista todos os blocos numerados em ordem sequencial. Cada bloco pode ser expandido ou recolhido e conta com ações para adicionar perguntas (+ Nova Pergunta), editar ou excluir.",
+                "Sob cada pergunta são exibidas as opções de resposta (A, B, C, D, E...) acompanhadas do Eixo Temático e do Peso vinculados."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_17.webp",
+              "width": 1558,
+              "height": 920,
+              "caption": "Figura 17 — Tela Gerenciamento do Mapeamento de Carreira exibindo o Bloco 1 expandido com suas perguntas e opções vinculadas a eixos."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Novo Bloco:clique em + Novo Bloco para criar uma nova etapa do questionário, informando Ordem*, Título* e Texto de Introdução."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_18.webp",
+              "width": 495,
+              "height": 572,
+              "caption": "Figura 18 — Modal Novo Bloco para cadastrar uma nova seção de perguntas no Mapeamento de Carreira."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Nova Pergunta e Match de Área:clique em + Nova Pergunta dentro de um bloco para cadastrar o Enunciado da Pergunta* e adicionar as opções de resposta (+ Adicionar Opção). Para cada alternativa, informe o texto da resposta, o Eixo Temático correspondente (match de área) e o Peso na pontuação final."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_19.webp",
+              "width": 841,
+              "height": 681,
+              "caption": "Figura 19 — Modal Nova Pergunta exibindo o enunciado e a lista de opções de resposta."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_20.webp",
+              "width": 842,
+              "height": 641,
+              "caption": "Figura 20 — Seleção do Eixo Temático (match de área) e do peso para cada alternativa de resposta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 5,
+      "group": "Gamificação e Portal",
+      "slug": "avatares",
+      "route": "/administrador/avatares",
+      "title": "Gerenciar Avatares",
+      "summary": "Acesse Administração > Gerenciar Avatares para administrar o catálogo de avatares personalizáveis disponíveis aos usuários da plataforma.",
+      "videos": [
+        "administrador/administrador-05-gerenciar-avatares.mp4"
+      ],
+      "sections": [
+        {
+          "id": "gerenciar-avatares",
+          "key": "5.1.",
+          "title": "Gerenciar Avatares",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Administração > Gerenciar Avatares para administrar o catálogo de avatares personalizáveis disponíveis aos usuários da plataforma."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Na grade principal, pesquise avatares por nome ou preço e utilize os botões Editar ou Excluir em cada cartão."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_21.webp",
+              "width": 1558,
+              "height": 595,
+              "caption": "Figura 21 — Tela Gerenciamento de Avatares exibindo o catálogo de personagens cadastrados."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Novo Avatar:clique em + Novo Avatar, preencha o Nome do Avatar*, o Preço (pontos)* (0 para avatar gratuito), escolha a Cor do Avatar* na paleta e envie a Imagem do Avatar (preferencialmente PNG com fundo transparente). Clique em Salvar Avatar para confirmar."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_22.webp",
+              "width": 539,
+              "height": 689,
+              "caption": "Figura 22 — Modal Novo Avatar com definição de nome, preço em pontos, cor de fundo e upload de imagem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 6,
+      "group": "Gamificação e Portal",
+      "slug": "insignias",
+      "route": "/administrador/insignias",
+      "title": "Gerenciar Insígnias",
+      "summary": "Acesse Administração > Gerenciar Insígnias para criar e administrar as conquistas concedidas aos usuários ao concluírem trilhas e metas na plataforma.",
+      "videos": [
+        "administrador/administrador-06-gerenciar-insignias.mp4"
+      ],
+      "sections": [
+        {
+          "id": "gerenciar-ins-gnias",
+          "key": "5.2.",
+          "title": "Gerenciar Insígnias",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Administração > Gerenciar Insígnias para criar e administrar as conquistas concedidas aos usuários ao concluírem trilhas e metas na plataforma."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "A tela inicial permite buscar insígnias por título ou descrição e iniciar um novo cadastro pelo botão + Nova Insígnia."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_23.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 23 — Tela Gerenciamento de Insígnias com campo de busca e botão + Nova Insígnia."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "No modal Nova Insígnia, preencha Título*, Descrição, selecione a Raridade da Insígnia* (Comum, Raro, Épico ou Lendário), vincule a Trilha Associada* e faça o upload da Imagem da Insígnia (PNG, JPG ou WebP até 5 MB; recomendado 512×512). Conclua clicando em Salvar Insígnia."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_24.webp",
+              "width": 483,
+              "height": 689,
+              "caption": "Figura 24 — Modal Nova Insígnia (parte superior): título, descrição e escolha da raridade."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_25.webp",
+              "width": 483,
+              "height": 689,
+              "caption": "Figura 25 — Modal Nova Insígnia (parte inferior): seleção da trilha associada e upload da imagem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 7,
+      "group": "Gamificação e Portal",
+      "slug": "noticias",
+      "route": "/administrador/noticias",
+      "title": "Gerenciar Notícias",
+      "summary": "Acesse Administração > Gerenciar Notícias para publicar, destacar, editar ou remover notícias exibidas no portal para todos os perfis de usuários.",
+      "videos": [
+        "administrador/administrador-07-gerenciar-noticias.mp4"
+      ],
+      "sections": [
+        {
+          "id": "gerenciar-not-cias",
+          "key": "5.3.",
+          "title": "Gerenciar Notícias",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Administração > Gerenciar Notícias para publicar, destacar, editar ou remover notícias exibidas no portal para todos os perfis de usuários."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Utilize a busca por título/resumo/autor ou os filtros por categoria (Todas, Carreira, Educação, Eventos, Pesquisa e Tecnologia).",
+                "Notícias marcadas como Destaque recebem um selo dourado no canto superior direito do cartão."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_26.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 26 — Tela Gerenciamento de Notícias com filtros por categoria e cartões das publicações."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Clique em + Nova Notícia para preencher Título*, Categoria*, Resumo*, Conteúdo*, Tempo de Leitura, Autor, enviar a Imagem de Capa e definir se a notícia aparecerá como Destaque. Clique em Salvar Notícia para publicar."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_27.webp",
+              "width": 855,
+              "height": 689,
+              "caption": "Figura 27 — Modal Nova Notícia (parte superior): título, categoria, resumo e conteúdo."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_28.webp",
+              "width": 855,
+              "height": 689,
+              "caption": "Figura 28 — Modal Nova Notícia (parte inferior): tempo de leitura, autor, imagem de capa e opção Destaque."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 8,
+      "group": "Gamificação e Portal",
+      "slug": "artigos",
+      "route": "/administrador/artigos",
+      "title": "Gerenciar Artigos",
+      "summary": "Acesse Administração > Gerenciar Artigos para consultar, publicar, revisar e moderar os artigos enviados na plataforma (incluindo publicações com status Aguardando validação).",
+      "videos": [
+        "administrador/administrador-08-gerenciar-artigos.mp4"
+      ],
+      "sections": [
+        {
+          "id": "gerenciar-artigos",
+          "key": "5.4.",
+          "title": "Gerenciar Artigos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Administração > Gerenciar Artigos para consultar, publicar, revisar e moderar os artigos enviados na plataforma (incluindo publicações com status Aguardando validação)."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Tabela Consulta de Artigos:permite buscar por título ou autor, filtrar por categoria e status (Ativo ou Aguardando validação), ordenar por data e acompanhar curtidas. Na coluna Ações, clique no ícone de olho para visualizar, no lápis para editar/aprovar ou na lixeira para excluir."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_29.webp",
+              "width": 1558,
+              "height": 745,
+              "caption": "Figura 29 — Tela Consulta de Artigos com filtros, status de validação e ações de visualização, edição e exclusão."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Visualizar Artigo:abre a leitura completa do artigo com sua imagem de capa, data, categoria, texto integral e botão rápido Editar."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_30.webp",
+              "width": 683,
+              "height": 570,
+              "caption": "Figura 30 — Modal Visualizar Artigo exibindo a prévia completa da publicação."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Novo Artigo:clique em + Novo Artigo para cadastrar diretamente uma publicação informando Título*, Categoria*, Resumo*, Conteúdo* e Imagem de Capa."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_31.webp",
+              "width": 751,
+              "height": 689,
+              "caption": "Figura 31 — Modal Novo Artigo para cadastro e publicação de novos textos no portal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 9,
+      "group": "Rede e Contas",
+      "slug": "unidades",
+      "route": "/administrador/unidades",
+      "title": "Gerenciar Unidades",
+      "summary": "Acesse Administração > Gerenciar Unidades para consultar todas as Etecs e Fatecs cadastradas na rede.",
+      "videos": [
+        "administrador/administrador-09-gerenciar-unidades.mp4"
+      ],
+      "sections": [
+        {
+          "id": "gerenciar-unidades",
+          "key": "6.1.",
+          "title": "Gerenciar Unidades",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Administração > Gerenciar Unidades para consultar todas as Etecs e Fatecs cadastradas na rede."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Filtros e busca:pesquise por nome da unidade, código, município ou e-mail e filtre por tipo (Todos os tipos) ou status (Todos os status).",
+                "Cada cartão exibe o nome oficial, código institucional, cidade/UF, endereço, telefone, e-mail, site e o botão Ver Detalhes."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_32.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 32 — Tela Consulta de Unidades com busca, filtros e listagem das Etecs e Fatecs."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Detalhes da Unidade:ao clicar em Ver Detalhes, a janela exibe os dados completos de localização, contato, cursos/informações institucionais e vínculos da unidade."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_33.webp",
+              "width": 639,
+              "height": 632,
+              "caption": "Figura 33 — Modal Detalhes da Unidade com endereço completo e informações de contato."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 10,
+      "group": "Rede e Contas",
+      "slug": "empresas",
+      "route": "/administrador/empresas",
+      "title": "Gerenciar Empresas",
+      "summary": "Acesse Administração > Gerenciar Empresas para cadastrar e gerenciar todas as empresas parceiras vinculadas às unidades do Centro Paula Souza.",
+      "videos": [
+        "administrador/administrador-10-gerenciar-empresas.mp4"
+      ],
+      "sections": [
+        {
+          "id": "gerenciar-empresas",
+          "key": "6.2.",
+          "title": "Gerenciar Empresas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Administração > Gerenciar Empresas para cadastrar e gerenciar todas as empresas parceiras vinculadas às unidades do Centro Paula Souza."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Na tela Cadastro de Empresas, utilize a busca e os filtros por unidade e status de acesso ao sistema. Cada cartão oferece os botões Ver, Editar e Excluir."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_34.webp",
+              "width": 1558,
+              "height": 635,
+              "caption": "Figura 34 — Tela Cadastro de Empresas no perfil Administrador com listagem de empresas parceiras."
+            },
+            {
+              "type": "paragraph",
+              "text": "Clique em + Nova Empresa para abrir o formulário estruturado em 3 abas:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Dados Básicos:Razão Social / Nome da Empresa*, CNPJ, Área de Atuação, Telefone, Celular, Unidade vinculada e Representante."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_35.webp",
+              "width": 841,
+              "height": 664,
+              "caption": "Figura 35 — Modal Nova Empresa — aba Dados Básicos."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Endereço:CEP (com preenchimento assistido), Logradouro, Número, Complemento, Bairro, Cidade e Estado (UF)."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_36.webp",
+              "width": 841,
+              "height": 580,
+              "caption": "Figura 36 — Modal Nova Empresa — aba Endereço."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Acesso ao Sistema:permite habilitar ou desabilitar o login da empresa na plataforma, definindo e-mail de acesso e senha inicial. Conclua clicando em Salvar Empresa."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_37.webp",
+              "width": 841,
+              "height": 504,
+              "caption": "Figura 37 — Modal Nova Empresa — aba Acesso ao Sistema."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 11,
+      "group": "Rede e Contas",
+      "slug": "usuarios",
+      "route": "/administrador/usuarios",
+      "title": "Gerenciar Usuários",
+      "summary": "Acesse Administração > Gerenciar Usuários para administrar contas de alunos, professores, superintendentes (diretores), empresas e administradores em todo o sistema.",
+      "videos": [
+        "administrador/administrador-11-gerenciar-usuarios.mp4"
+      ],
+      "sections": [
+        {
+          "id": "gerenciar-usu-rios",
+          "key": "6.3.",
+          "title": "Gerenciar Usuários",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Administração > Gerenciar Usuários para administrar contas de alunos, professores, superintendentes (diretores), empresas e administradores em todo o sistema."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Consulta de Usuários:pesquise por nome, e-mail ou CPF e filtre por perfil de acesso (Todas os acessos) ou situação da conta (Todos os status). A tabela exibe Usuário/ID, Contato, Role (perfil), Status, Pontos/XP, Unidades vinculadas, Permissões (Artigos e Empresas) e Ações (Visualizar e Editar)."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_38.webp",
+              "width": 1558,
+              "height": 708,
+              "caption": "Figura 38 — Tela Consulta de Usuários com busca, filtros, perfis, pontuação e ações de gerenciamento (dados ilustrativos)."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Detalhes do Usuário:clique no ícone de olho para abrir o resumo completo da conta — contatos, pontuação/XP, unidades vinculadas, avatares e permissões especiais."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_39.webp",
+              "width": 639,
+              "height": 684,
+              "caption": "Figura 39 — Modal Detalhes do Usuário exibindo dados de contato, pontuação, unidades e permissões (dados ilustrativos)."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Editar Usuário:clique no ícone de lápis (ou em Editar no rodapé dos detalhes) para alterar foto, Nome*, E-mail Institucional*, E-mail Pessoal, CPF, Role* (perfil de acesso), Status (Ativo/Inativo), Pontos, XP, Permissões Especiais (Publicar Artigos e Cadastrar Empresas) e Unidades Vinculadas. Clique em Salvar Alterações para gravar."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_40.webp",
+              "width": 611,
+              "height": 689,
+              "caption": "Figura 40 — Modal Editar Usuário permitindo ajustar perfil (Role), status, pontuação, permissões especiais e unidades vinculadas (dados ilustrativos)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 12,
+      "group": "Recursos Compartilhados",
+      "slug": "area-da-unidade",
+      "route": "/administrador/area-da-unidade",
+      "title": "Área da Unidade e Permissões",
+      "summary": "Além das telas globais do menu Administração, o Administrador possui acesso completo à Área da Unidade, com os mesmos recursos de gestão local disponíveis ao perfil de Superintendente/Coordenador.",
+      "videos": [
+        "superintendente/superintendente-02-permissoes-de-edicao-e-unidade.mp4"
+      ],
+      "sections": [
+        {
+          "id": "rea-da-unidade-indicadores-permiss-es-eventos-e-avisos",
+          "key": "7.",
+          "title": "Área da Unidade: Indicadores, Permissões, Eventos e Avisos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Além das telas globais do menu Administração, o Administrador possui acesso completo à Área da Unidade, com os mesmos recursos de gestão local disponíveis ao perfil de Superintendente/Coordenador."
+            }
+          ]
+        },
+        {
+          "id": "indicadores-engajamento-ranking-e-trilhas-mais-procuradas",
+          "key": "7.1.",
+          "title": "Indicadores, engajamento, ranking e trilhas mais procuradas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na Área da Unidade, o Administrador acompanha a quantidade de alunos e professores ativos da unidade selecionada, o gráfico de engajamento mensal, o ranking de estudantes mais engajados, o mural de avisos, os eventos programados e as trilhas mais procuradas."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_41.webp",
+              "width": 1558,
+              "height": 1185,
+              "caption": "Figura 41 — Área da Unidade (parte superior): botões Permissões, + Novo Evento e Novo Aviso, estatísticas, gráfico de engajamento e ranking (dados ilustrativos)."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_42.webp",
+              "width": 1558,
+              "height": 1367,
+              "caption": "Figura 42 — Área da Unidade (parte inferior): murais de Avisos e Eventos da unidade e cartões de Trilhas Mais Procuradas."
+            }
+          ]
+        },
+        {
+          "id": "trocar-de-unidade",
+          "key": "7.2.",
+          "title": "Trocar de Unidade",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Quando vinculado a mais de uma unidade (Etec ou Fatec), o Administrador pode alternar rapidamente o contexto clicando no botão com o nome da unidade atual no topo da Área da Unidade para abrir o menu SUAS UNIDADES."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_43.webp",
+              "width": 648,
+              "height": 273,
+              "caption": "Figura 43 — Menu suspenso SUAS UNIDADES para alternar entre as unidades vinculadas ao perfil."
+            }
+          ]
+        },
+        {
+          "id": "permiss-es-de-edi-o",
+          "key": "7.3.",
+          "title": "Permissões de Edição",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique no botão Permissões no topo da Área da Unidade para controlar quais professores podem criar, editar ou excluir eventos e avisos na unidade selecionada."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Pesquise docentes por nome, e-mail ou cargo, utilize os atalhos Marcar Todos / Desmarcar Todos ou marque individualmente cada professor e clique em Salvar Permissões."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_44.webp",
+              "width": 612,
+              "height": 372,
+              "caption": "Figura 44 — Janela Permissões de Edição para habilitar ou revogar o acesso de edição de professores na unidade."
+            }
+          ]
+        },
+        {
+          "id": "cadastrar-evento-e-publicar-novo-aviso",
+          "key": "7.4.",
+          "title": "Cadastrar Evento e Publicar Novo Aviso",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Cadastrar Evento (+ Novo Evento):preencha Título*, Descrição*, Data*, Horário*, Local*, Categoria*, capacidade máxima e imagem opcional, finalizando em Cadastrar Evento."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_45.webp",
+              "width": 544,
+              "height": 709,
+              "caption": "Figura 45 — Modal Cadastrar Evento para divulgar palestras, feiras e atividades da unidade."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Novo Aviso (Novo Aviso):preencha Título*, Mensagem*, Prioridade* (Baixa, Média ou Alta) e Data de Expiração opcional, finalizando em Publicar Aviso."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_46.webp",
+              "width": 468,
+              "height": 679,
+              "caption": "Figura 46 — Modal Novo Aviso para publicar comunicados no mural da unidade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 13,
+      "group": "Recursos Compartilhados",
+      "slug": "dashboard-talentos",
+      "route": "/administrador/dashboard-talentos",
+      "title": "Dashboard da Fonte de Talentos",
+      "summary": "O item Dashboard do menu lateral dá acesso ao Relatório da Fonte de Talentos, um painel analítico estratégico alimentado pela base de dados do LinkedIn (LinkedIn Talent Insights). Ele apoia decisões de criação de trilhas, atualização curricular e parcerias com empresas em todo o Centro Paula Souza.",
+      "videos": [
+        "compartilhados/geral-01-dashboard-fonte-de-talentos.mp4"
+      ],
+      "sections": [
+        {
+          "id": "dashboard-relat-rio-da-fonte-de-talentos-linkedin",
+          "key": "9.",
+          "title": "Dashboard: Relatório da Fonte de Talentos (LinkedIn)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O item Dashboard do menu lateral dá acesso ao Relatório da Fonte de Talentos, um painel analítico estratégico alimentado pela base de dados do LinkedIn (LinkedIn Talent Insights). Ele apoia decisões de criação de trilhas, atualização curricular e parcerias com empresas em todo o Centro Paula Souza."
+            }
+          ]
+        },
+        {
+          "id": "vis-o-geral-indicadores-chave-e-insights",
+          "key": "9.1.",
+          "title": "Visão Geral: indicadores-chave e insights",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A aba Visão Geral reúne os indicadores macro da fonte de talentos (profissionais disponíveis, variação anual, vagas abertas, demanda de contratação) e os principais destaques resumidos nos cartões de Insights."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_60.webp",
+              "width": 1558,
+              "height": 1114,
+              "caption": "Figura 60 — Dashboard — Relatório da Fonte de Talentos (LinkedIn): cabeçalho e indicadores da Visão Geral."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_61.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 61 — Dashboard — Visão Geral: cartões de Insights estratégicos da base do LinkedIn."
+            }
+          ]
+        },
+        {
+          "id": "compet-ncias-demanda-e-g-nero",
+          "key": "9.2.",
+          "title": "Competências, Demanda e Gênero",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Competências:ranqueia as habilidades técnicas e comportamentais mais presentes e em maior crescimento entre os profissionais.",
+                "Demanda:compara a procura do mercado por área e o ritmo de contratações.",
+                "Gênero:apresenta a distribuição de representatividade de gênero no recorte analisado."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_62.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 62 — Aba Competências — habilidades mais frequentes e de maior crescimento (base LinkedIn)."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_63.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 63 — Aba Demanda — indicadores de procura e dinamismo do mercado (base LinkedIn)."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_64.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 64 — Aba Gênero — distribuição de profissionais por gênero (base LinkedIn)."
+            }
+          ]
+        },
+        {
+          "id": "setores-localidades-e-empresas",
+          "key": "9.3.",
+          "title": "Setores, Localidades e Empresas",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Setores:evidencia os segmentos econômicos que mais concentram talentos e vagas.",
+                "Localidades:mostra a distribuição geográfica de profissionais e oportunidades por região/cidade.",
+                "Empresas:lista as principais organizações empregadoras e contratantes do mercado."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_65.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 65 — Aba Setores — segmentos econômicos de maior destaque (base LinkedIn)."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_66.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 66 — Aba Localidades — distribuição geográfica dos talentos e vagas (base LinkedIn)."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_67.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 67 — Aba Empresas — organizações que mais empregam e contratam (base LinkedIn)."
+            }
+          ]
+        },
+        {
+          "id": "educa-o-e-propostas-de-valor",
+          "key": "9.4.",
+          "title": "Educação e Propostas de Valor",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Educação:detalha níveis de formação, instituições de ensino e áreas acadêmicas mais recorrentes.",
+                "Propostas de Valor:revela quais atributos e benefícios profissionais mais atraem os talentos na hora de escolher uma empresa."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_68.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 68 — Aba Educação — perfil educacional e instituições de formação (base LinkedIn)."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_69.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 69 — Aba Propostas de Valor — fatores mais valorizados pelos profissionais (base LinkedIn)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "administrador",
+      "profileLabel": "Administrador",
+      "order": 14,
+      "group": "Recursos Compartilhados",
+      "slug": "recursos-comuns",
+      "route": "/administrador/recursos-comuns",
+      "title": "Meu Aprendizado, Perfil e Portal",
+      "summary": "O perfil de Administrador também dispõe de toda a experiência de aprendizado, personalização de perfil e ferramentas de apoio existentes nos perfis de Aluno, Professor e Superintendente/Coordenador — útil tanto para capacitação própria quanto para validação dos conteúdos publicados.",
+      "videos": [
+        "aluno/aluno-06-avatar.mp4",
+        "aluno/aluno-07-trilhas-formativas.mp4",
+        "aluno/aluno-10-meus-certificados.mp4",
+        "aluno/aluno-11-simulador-de-entrevistas.mp4",
+        "aluno/aluno-13-plataformas-de-emprego.mp4",
+        "aluno/aluno-14-noticias-e-artigos.mp4"
+      ],
+      "sections": [
+        {
+          "id": "meu-aprendizado-gerenciamento-do-perfil-e-recursos-de-apoio",
+          "key": "8.",
+          "title": "Meu Aprendizado, Gerenciamento do Perfil e Recursos de Apoio",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O perfil de Administrador também dispõe de toda a experiência de aprendizado, personalização de perfil e ferramentas de apoio existentes nos perfis de Aluno, Professor e Superintendente/Coordenador — útil tanto para capacitação própria quanto para validação dos conteúdos publicados."
+            }
+          ]
+        },
+        {
+          "id": "meu-acesso-e-bot-o-do-p-nico",
+          "key": "8.1.",
+          "title": "Meu Acesso e Botão do Pânico",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Em Meu Aprendizado > Meu Acesso, o Administrador visualiza seu painel pessoal de estudos (pontos, XP, avatar, trilhas em andamento, eventos, avisos, mapa de empresas próximas e vínculos) e o Botão do Pânico."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Botão do Pânico:localizado logo abaixo do nome e da pontuação, ao lado da foto de perfil, reúne trilhas complementares sugeridas pela plataforma (como competências comportamentais / soft skills) fora das trilhas de formação principais."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_47.webp",
+              "width": 1600,
+              "height": 723,
+              "caption": "Figura 47 — Tela Meu Aprendizado > Meu Acesso no perfil Administrador."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_48.webp",
+              "width": 650,
+              "height": 190,
+              "caption": "Figura 48 — Localização do Botão do Pânico abaixo do nome e pontuação no perfil Administrador."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_49.webp",
+              "width": 1151,
+              "height": 638,
+              "caption": "Figura 49 — Janela do Botão do Pânico exibindo trilhas complementares recomendadas."
+            }
+          ]
+        },
+        {
+          "id": "gerenciamento-do-perfil-e-alterar-avatar",
+          "key": "8.2.",
+          "title": "Gerenciamento do Perfil e Alterar Avatar",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique no ícone do perfil no canto superior direito e selecione Ver Perfil para abrir a janela Meu Perfil (com as abas Editar Dados e Visualizar Perfil). Nela é possível atualizar foto, nome, e-mail pessoal, redes sociais e alterar a senha de acesso."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_50.webp",
+              "width": 841,
+              "height": 689,
+              "caption": "Figura 50 — Janela Meu Perfil do Administrador com a aba Editar Dados."
+            },
+            {
+              "type": "paragraph",
+              "text": "Para personalizar o personagem exibido no cartão de pontuação, clique em Alterar Avatar na tela Meu Acesso, escolha um dos avatares disponíveis e salve."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_51.webp",
+              "width": 1028,
+              "height": 988,
+              "caption": "Figura 51 — Janela Escolha seu Avatar para personalização do perfil."
+            }
+          ]
+        },
+        {
+          "id": "trilhas-formativas-aulas-quiz-e-meus-certificados",
+          "key": "8.3.",
+          "title": "Trilhas Formativas, Aulas, Quiz e Meus Certificados",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Em Meu Aprendizado > Trilhas Formativas, o Administrador pode pesquisar e filtrar trilhas por eixo temático, assistir às videoaulas, responder aos quizzes avaliativos e validar a experiência do aluno ponta a ponta. Os certificados concluídos ficam disponíveis em Meu Aprendizado > Meus Certificados."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_52.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 52 — Tela Trilhas Formativas com busca e filtros por eixo temático."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_53.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 53 — Listagem de cartões de Trilhas Formativas disponíveis na plataforma."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_54.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 54 — Tela Meus Certificados para consulta e emissão de certificados concluídos."
+            }
+          ]
+        },
+        {
+          "id": "simulador-de-entrevista-com-ia-vlibras-e-plataformas-de-emprego",
+          "key": "8.4.",
+          "title": "Simulador de Entrevista com IA (VLibras) e Plataformas de Emprego",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Os recursos de Simulador de Entrevista (com feedback detalhado por competência e suporte ao recurso de acessibilidade VLibras) e Plataformas de Emprego (acesso rápido a 6 portais externos de vagas e dicas de perfil) são voltados prioritariamente aos estudantes, mas também ficam acessíveis ao Administrador para consulta e validação."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_55.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 55 — Simulador de Entrevista com Inteligência Artificial em andamento."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_56.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 56 — Relatório de desempenho e feedback gerado ao término da simulação de entrevista."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_57.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 57 — Tela Plataformas de Emprego com acesso direto a portais externos de oportunidades."
+            }
+          ]
+        },
+        {
+          "id": "visualiza-o-de-not-cias-e-artigos-no-portal",
+          "key": "8.5.",
+          "title": "Visualização de Notícias e Artigos no Portal",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pelos itens Notícias e Artigos do menu principal, o Administrador visualiza exatamente como as publicações cadastradas nos módulos de gerenciamento aparecem para toda a comunidade CPS."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_58.webp",
+              "width": 1558,
+              "height": 983,
+              "caption": "Figura 58 — Tela pública de Notícias com busca, filtros por categoria e cartões de destaque."
+            },
+            {
+              "type": "image",
+              "src": "images/administrador/administrador_fig_59.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 59 — Tela pública de Artigos com busca, filtros e listagem das publicações ativas."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

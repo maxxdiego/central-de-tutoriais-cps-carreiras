@@ -1,0 +1,497 @@
+{
+  "version": "1.0.0",
+  "generatedFrom": "4 manuais .docx finais aprovados + 32 vídeos padronizados em vídeos/portal/",
+  "videosBaseDir": "C:\\Users\\Prof. Diego\\OneDrive - Etec Centro Paula Souza\\Desktop\\Projeto Tutoriais - CPS Carreiras\\vídeos\\portal",
+  "manualsDir": "manuais",
+  "imagesDir": "images",
+  "contentDir": "content",
+  "profiles": [
+    {
+      "id": "aluno",
+      "label": "Aluno / Egresso",
+      "contentFile": "content/aluno.json",
+      "downloads": {
+        "docx": "manuais/Manual_CPS_Carreiras_Aluno.docx",
+        "pdf": "manuais/Manual_CPS_Carreiras_Aluno.pdf"
+      },
+      "pageCount": 13,
+      "imageCount": 51,
+      "faqCount": 9,
+      "routes": [
+        {
+          "group": "Primeiros Passos",
+          "slug": "login",
+          "route": "/aluno/login",
+          "title": "Apresentação e Login",
+          "videos": [
+            "aluno/aluno-01-apresentacao.mp4",
+            "aluno/aluno-02-login.mp4"
+          ]
+        },
+        {
+          "group": "Primeiros Passos",
+          "slug": "mapeamento",
+          "route": "/aluno/mapeamento",
+          "title": "Mapeamento de Carreira",
+          "videos": [
+            "aluno/aluno-03-mapeamento-de-carreira.mp4"
+          ]
+        },
+        {
+          "group": "Primeiros Passos",
+          "slug": "pagina-inicial",
+          "route": "/aluno/pagina-inicial",
+          "title": "Página Inicial e Meu Acesso",
+          "videos": [
+            "aluno/aluno-04-pagina-inicial.mp4"
+          ]
+        },
+        {
+          "group": "Meu Perfil",
+          "slug": "perfil",
+          "route": "/aluno/perfil",
+          "title": "Editar Perfil e Redes Sociais",
+          "videos": [
+            "aluno/aluno-05-perfil.mp4"
+          ]
+        },
+        {
+          "group": "Meu Perfil",
+          "slug": "avatar",
+          "route": "/aluno/avatar",
+          "title": "Personalizar Avatar",
+          "videos": [
+            "aluno/aluno-06-avatar.mp4"
+          ]
+        },
+        {
+          "group": "Aprendizado",
+          "slug": "trilhas",
+          "route": "/aluno/trilhas",
+          "title": "Trilhas Formativas",
+          "videos": [
+            "aluno/aluno-07-trilhas-formativas.mp4",
+            "aluno/aluno-08-buscando-e-iniciando-trilha.mp4"
+          ]
+        },
+        {
+          "group": "Aprendizado",
+          "slug": "aulas-e-quiz",
+          "route": "/aluno/aulas-e-quiz",
+          "title": "Aulas e Quiz",
+          "videos": [
+            "aluno/aluno-09-respondendo-quiz.mp4"
+          ]
+        },
+        {
+          "group": "Aprendizado",
+          "slug": "certificados",
+          "route": "/aluno/certificados",
+          "title": "Meus Certificados",
+          "videos": [
+            "aluno/aluno-10-meus-certificados.mp4"
+          ]
+        },
+        {
+          "group": "Carreira e Apoio",
+          "slug": "simulador",
+          "route": "/aluno/simulador",
+          "title": "Simulador de Entrevistas com IA",
+          "videos": [
+            "aluno/aluno-11-simulador-de-entrevistas.mp4"
+          ]
+        },
+        {
+          "group": "Carreira e Apoio",
+          "slug": "simulador-libras",
+          "route": "/aluno/simulador-libras",
+          "title": "Simulador com Acessibilidade em Libras",
+          "videos": [
+            "aluno/aluno-12-simulador-de-entrevistas-libras.mp4"
+          ]
+        },
+        {
+          "group": "Carreira e Apoio",
+          "slug": "plataformas-emprego",
+          "route": "/aluno/plataformas-emprego",
+          "title": "Plataformas de Emprego",
+          "videos": [
+            "aluno/aluno-13-plataformas-de-emprego.mp4"
+          ]
+        },
+        {
+          "group": "Comunidade e Unidade",
+          "slug": "noticias-e-artigos",
+          "route": "/aluno/noticias-e-artigos",
+          "title": "Notícias e Artigos",
+          "videos": [
+            "aluno/aluno-14-noticias-e-artigos.mp4"
+          ]
+        },
+        {
+          "group": "Comunidade e Unidade",
+          "slug": "area-da-unidade",
+          "route": "/aluno/area-da-unidade",
+          "title": "Botão do Pânico e Área da Unidade",
+          "videos": [
+            "aluno/aluno-15-botao-do-panico-e-area-da-unidade.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "professor",
+      "label": "Professor",
+      "contentFile": "content/professor.json",
+      "downloads": {
+        "docx": "manuais/Manual_CPS_Carreiras_Professor.docx",
+        "pdf": "manuais/Manual_CPS_Carreiras_Professor.pdf"
+      },
+      "pageCount": 10,
+      "imageCount": 63,
+      "faqCount": 9,
+      "routes": [
+        {
+          "group": "Primeiros Passos",
+          "slug": "login",
+          "route": "/professor/login",
+          "title": "Login e Acesso",
+          "videos": [
+            "aluno/aluno-02-login.mp4"
+          ]
+        },
+        {
+          "group": "Primeiros Passos",
+          "slug": "perfil",
+          "route": "/professor/perfil",
+          "title": "Menu, Perfil e Página Inicial",
+          "videos": [
+            "professor/professor-01-perfil.mp4",
+            "aluno/aluno-06-avatar.mp4"
+          ]
+        },
+        {
+          "group": "Gestão da Unidade e Parcerias",
+          "slug": "area-da-unidade",
+          "route": "/professor/area-da-unidade",
+          "title": "Área da Unidade, Eventos e Avisos",
+          "videos": [
+            "professor/professor-02-area-da-unidade-eventos-e-avisos.mp4"
+          ]
+        },
+        {
+          "group": "Gestão da Unidade e Parcerias",
+          "slug": "empresas",
+          "route": "/professor/empresas",
+          "title": "Cadastrar Empresa",
+          "videos": [
+            "professor/professor-03-cadastro-de-empresas.mp4"
+          ]
+        },
+        {
+          "group": "Inteligência de Mercado",
+          "slug": "dashboard-talentos",
+          "route": "/professor/dashboard-talentos",
+          "title": "Dashboard da Fonte de Talentos",
+          "videos": [
+            "compartilhados/geral-01-dashboard-fonte-de-talentos.mp4"
+          ]
+        },
+        {
+          "group": "Aperfeiçoamento e Apoio",
+          "slug": "trilhas",
+          "route": "/professor/trilhas",
+          "title": "Trilhas Formativas e Quiz",
+          "videos": [
+            "aluno/aluno-07-trilhas-formativas.mp4",
+            "aluno/aluno-08-buscando-e-iniciando-trilha.mp4",
+            "aluno/aluno-09-respondendo-quiz.mp4"
+          ]
+        },
+        {
+          "group": "Aperfeiçoamento e Apoio",
+          "slug": "certificados",
+          "route": "/professor/certificados",
+          "title": "Meus Certificados",
+          "videos": [
+            "aluno/aluno-10-meus-certificados.mp4"
+          ]
+        },
+        {
+          "group": "Aperfeiçoamento e Apoio",
+          "slug": "simulador",
+          "route": "/professor/simulador",
+          "title": "Simulador de Entrevistas e Libras",
+          "videos": [
+            "aluno/aluno-11-simulador-de-entrevistas.mp4",
+            "aluno/aluno-12-simulador-de-entrevistas-libras.mp4"
+          ]
+        },
+        {
+          "group": "Aperfeiçoamento e Apoio",
+          "slug": "plataformas-emprego",
+          "route": "/professor/plataformas-emprego",
+          "title": "Plataformas de Emprego",
+          "videos": [
+            "aluno/aluno-13-plataformas-de-emprego.mp4"
+          ]
+        },
+        {
+          "group": "Conteúdo",
+          "slug": "noticias-e-artigos",
+          "route": "/professor/noticias-e-artigos",
+          "title": "Notícias e Artigos",
+          "videos": [
+            "aluno/aluno-14-noticias-e-artigos.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "superintendente",
+      "label": "Superintendente / Coordenador",
+      "contentFile": "content/superintendente.json",
+      "downloads": {
+        "docx": "manuais/Manual_CPS_Carreiras_Superintendente_Coordenador.docx",
+        "pdf": "manuais/Manual_CPS_Carreiras_Superintendente_Coordenador.pdf"
+      },
+      "pageCount": 9,
+      "imageCount": 59,
+      "faqCount": 8,
+      "routes": [
+        {
+          "group": "Gestão da Unidade",
+          "slug": "visao-geral",
+          "route": "/superintendente/visao-geral",
+          "title": "Visão Geral, Perfil e Unidade",
+          "videos": [
+            "superintendente/superintendente-01-perfil-unidade-e-dashboard.mp4"
+          ]
+        },
+        {
+          "group": "Gestão da Unidade",
+          "slug": "permissoes",
+          "route": "/superintendente/permissoes",
+          "title": "Permissões de Edição, Eventos e Avisos",
+          "videos": [
+            "superintendente/superintendente-02-permissoes-de-edicao-e-unidade.mp4"
+          ]
+        },
+        {
+          "group": "Inteligência de Mercado",
+          "slug": "dashboard-talentos",
+          "route": "/superintendente/dashboard-talentos",
+          "title": "Dashboard da Fonte de Talentos",
+          "videos": [
+            "compartilhados/geral-01-dashboard-fonte-de-talentos.mp4"
+          ]
+        },
+        {
+          "group": "Meu Acesso e Perfil",
+          "slug": "meu-acesso",
+          "route": "/superintendente/meu-acesso",
+          "title": "Meu Acesso, Botão do Pânico e Avatar",
+          "videos": [
+            "aluno/aluno-06-avatar.mp4"
+          ]
+        },
+        {
+          "group": "Aperfeiçoamento e Apoio",
+          "slug": "trilhas",
+          "route": "/superintendente/trilhas",
+          "title": "Trilhas Formativas e Quiz",
+          "videos": [
+            "aluno/aluno-07-trilhas-formativas.mp4",
+            "aluno/aluno-08-buscando-e-iniciando-trilha.mp4",
+            "aluno/aluno-09-respondendo-quiz.mp4"
+          ]
+        },
+        {
+          "group": "Aperfeiçoamento e Apoio",
+          "slug": "certificados",
+          "route": "/superintendente/certificados",
+          "title": "Meus Certificados",
+          "videos": [
+            "aluno/aluno-10-meus-certificados.mp4"
+          ]
+        },
+        {
+          "group": "Aperfeiçoamento e Apoio",
+          "slug": "simulador",
+          "route": "/superintendente/simulador",
+          "title": "Simulador de Entrevistas e Libras",
+          "videos": [
+            "aluno/aluno-11-simulador-de-entrevistas.mp4",
+            "aluno/aluno-12-simulador-de-entrevistas-libras.mp4"
+          ]
+        },
+        {
+          "group": "Aperfeiçoamento e Apoio",
+          "slug": "plataformas-emprego",
+          "route": "/superintendente/plataformas-emprego",
+          "title": "Plataformas de Emprego",
+          "videos": [
+            "aluno/aluno-13-plataformas-de-emprego.mp4"
+          ]
+        },
+        {
+          "group": "Conteúdo",
+          "slug": "noticias-e-artigos",
+          "route": "/superintendente/noticias-e-artigos",
+          "title": "Notícias e Artigos",
+          "videos": [
+            "aluno/aluno-14-noticias-e-artigos.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administrador",
+      "label": "Administrador",
+      "contentFile": "content/administrador.json",
+      "downloads": {
+        "docx": "manuais/Manual_CPS_Carreiras_Administrador.docx",
+        "pdf": "manuais/Manual_CPS_Carreiras_Administrador.pdf"
+      },
+      "pageCount": 14,
+      "imageCount": 69,
+      "faqCount": 9,
+      "routes": [
+        {
+          "group": "Painel Global",
+          "slug": "dashboard",
+          "route": "/administrador/dashboard",
+          "title": "Dashboard Administrativo e Logs",
+          "videos": [
+            "administrador/administrador-01-dashboard-e-logs.mp4"
+          ]
+        },
+        {
+          "group": "Conteúdo Formativo",
+          "slug": "formacoes",
+          "route": "/administrador/formacoes",
+          "title": "Gerenciar Formações",
+          "videos": [
+            "administrador/administrador-02-gerenciar-formacoes.mp4"
+          ]
+        },
+        {
+          "group": "Conteúdo Formativo",
+          "slug": "trilhas",
+          "route": "/administrador/trilhas",
+          "title": "Gerenciar Trilhas",
+          "videos": [
+            "administrador/administrador-03-gerenciar-trilhas.mp4"
+          ]
+        },
+        {
+          "group": "Conteúdo Formativo",
+          "slug": "mapeamento",
+          "route": "/administrador/mapeamento",
+          "title": "Mapeamento de Carreira",
+          "videos": [
+            "administrador/administrador-04-mapeamento-de-carreira.mp4"
+          ]
+        },
+        {
+          "group": "Gamificação e Portal",
+          "slug": "avatares",
+          "route": "/administrador/avatares",
+          "title": "Gerenciar Avatares",
+          "videos": [
+            "administrador/administrador-05-gerenciar-avatares.mp4"
+          ]
+        },
+        {
+          "group": "Gamificação e Portal",
+          "slug": "insignias",
+          "route": "/administrador/insignias",
+          "title": "Gerenciar Insígnias",
+          "videos": [
+            "administrador/administrador-06-gerenciar-insignias.mp4"
+          ]
+        },
+        {
+          "group": "Gamificação e Portal",
+          "slug": "noticias",
+          "route": "/administrador/noticias",
+          "title": "Gerenciar Notícias",
+          "videos": [
+            "administrador/administrador-07-gerenciar-noticias.mp4"
+          ]
+        },
+        {
+          "group": "Gamificação e Portal",
+          "slug": "artigos",
+          "route": "/administrador/artigos",
+          "title": "Gerenciar Artigos",
+          "videos": [
+            "administrador/administrador-08-gerenciar-artigos.mp4"
+          ]
+        },
+        {
+          "group": "Rede e Contas",
+          "slug": "unidades",
+          "route": "/administrador/unidades",
+          "title": "Gerenciar Unidades",
+          "videos": [
+            "administrador/administrador-09-gerenciar-unidades.mp4"
+          ]
+        },
+        {
+          "group": "Rede e Contas",
+          "slug": "empresas",
+          "route": "/administrador/empresas",
+          "title": "Gerenciar Empresas",
+          "videos": [
+            "administrador/administrador-10-gerenciar-empresas.mp4"
+          ]
+        },
+        {
+          "group": "Rede e Contas",
+          "slug": "usuarios",
+          "route": "/administrador/usuarios",
+          "title": "Gerenciar Usuários",
+          "videos": [
+            "administrador/administrador-11-gerenciar-usuarios.mp4"
+          ]
+        },
+        {
+          "group": "Recursos Compartilhados",
+          "slug": "area-da-unidade",
+          "route": "/administrador/area-da-unidade",
+          "title": "Área da Unidade e Permissões",
+          "videos": [
+            "superintendente/superintendente-02-permissoes-de-edicao-e-unidade.mp4"
+          ]
+        },
+        {
+          "group": "Recursos Compartilhados",
+          "slug": "dashboard-talentos",
+          "route": "/administrador/dashboard-talentos",
+          "title": "Dashboard da Fonte de Talentos",
+          "videos": [
+            "compartilhados/geral-01-dashboard-fonte-de-talentos.mp4"
+          ]
+        },
+        {
+          "group": "Recursos Compartilhados",
+          "slug": "recursos-comuns",
+          "route": "/administrador/recursos-comuns",
+          "title": "Meu Aprendizado, Perfil e Portal",
+          "videos": [
+            "aluno/aluno-06-avatar.mp4",
+            "aluno/aluno-07-trilhas-formativas.mp4",
+            "aluno/aluno-10-meus-certificados.mp4",
+            "aluno/aluno-11-simulador-de-entrevistas.mp4",
+            "aluno/aluno-13-plataformas-de-emprego.mp4",
+            "aluno/aluno-14-noticias-e-artigos.mp4"
+          ]
+        }
+      ]
+    }
+  ],
+  "totalPages": 46,
+  "totalImages": 242,
+  "totalFaqs": 35
+}

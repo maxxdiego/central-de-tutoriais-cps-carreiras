@@ -1,0 +1,1054 @@
+{
+  "profile": "superintendente",
+  "label": "Superintendente / Coordenador",
+  "downloads": {
+    "docx": "manuais/Manual_CPS_Carreiras_Superintendente_Coordenador.docx",
+    "pdf": "manuais/Manual_CPS_Carreiras_Superintendente_Coordenador.pdf"
+  },
+  "pages": [
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "order": 1,
+      "group": "Gestão da Unidade",
+      "slug": "visao-geral",
+      "route": "/superintendente/visao-geral",
+      "title": "Visão Geral, Perfil e Unidade",
+      "summary": "A Página de Apresentação é a porta de entrada pública da plataforma CPS Carreiras. Este manual único atende tanto o perfil de Superintendente quanto o de Coordenador nas unidades do Centro Paula Souza, reunindo todas as funcionalidades de gestão escolar, comunicação, desenvolvimento profissional e inteligência de mercado.",
+      "videos": [
+        "superintendente/superintendente-01-perfil-unidade-e-dashboard.mp4"
+      ],
+      "sections": [
+        {
+          "id": "p-gina-de-apresenta-o-da-plataforma",
+          "key": "1.",
+          "title": "Página de Apresentação da Plataforma",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A Página de Apresentação é a porta de entrada pública da plataforma CPS Carreiras. Este manual único atende tanto o perfil de Superintendente quanto o de Coordenador nas unidades do Centro Paula Souza, reunindo todas as funcionalidades de gestão escolar, comunicação, desenvolvimento profissional e inteligência de mercado."
+            }
+          ]
+        },
+        {
+          "id": "vis-o-geral-e-acesso-ao-portal",
+          "key": "1.1.",
+          "title": "Visão geral e acesso ao portal",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ao abrir o endereço https://plataformacarreiras.cps.sp.gov.br, você verá o banner principal com o título 'Seu futuro começa aqui.' e, no canto superior direito da barra roxa, o botão Entrar."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_01.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 1 — Página inicial pública da plataforma CPS Carreiras, destacando o botão Entrar."
+            },
+            {
+              "type": "paragraph",
+              "text": "Rolando a página para baixo, a seção de benefícios apresenta os principais pilares oferecidos pela plataforma, como trilhas de desenvolvimento, orientação profissional e conexão com oportunidades do mercado."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_02.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 2 — Visão geral dos recursos e benefícios apresentados na página inicial."
+            }
+          ]
+        },
+        {
+          "id": "alternar-entre-modo-claro-e-modo-escuro",
+          "key": "1.2.",
+          "title": "Alternar entre Modo Claro e Modo Escuro",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No canto superior direito da barra de navegação, ao lado do botão Entrar (ou da foto de perfil, após o login), há um ícone de sol/lua. Clique sobre ele sempre que desejar alternar a interface entre o tema claro e o tema escuro para maior conforto visual."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_03.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 3 — Botão de alternância de tema e visualização da plataforma em Modo Escuro."
+            }
+          ]
+        },
+        {
+          "id": "processo-de-login-e-sa-da-segura",
+          "key": "2.",
+          "title": "Processo de Login e Saída Segura",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O acesso ao perfil de Superintendente / Coordenador é realizado com suas credenciais cadastradas na plataforma CPS Carreiras. Ao concluir o uso, especialmente em computadores compartilhados nas unidades de ensino, encerre sua sessão utilizando a opção Sair."
+            }
+          ]
+        },
+        {
+          "id": "como-acessar-sua-conta",
+          "key": "2.1.",
+          "title": "Como acessar sua conta",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Clique em Entrar: na página inicial pública, clique no botão Entrar no canto superior direito.",
+                "Informe seu e-mail e senha: na janela 'Acesse sua conta', digite seu e-mail institucional e sua senha.",
+                "Opcional — Lembrar-me: marque a caixa 'Lembrar-me' somente se estiver utilizando um dispositivo pessoal.",
+                "Clique no botão roxo Entrar: diferente de outros perfis, o Superintendente / Coordenador é direcionado automaticamente para a Área da Unidade logo após o login."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_04.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 4 — Janela 'Acesse sua conta' para autenticação na plataforma."
+            },
+            {
+              "type": "tip",
+              "text": "Recursos adicionais na tela de login • Esqueceu a senha?: link destinado à recuperação de acesso caso você não se lembre da sua senha atual. • E-mail Institucional: botão destinado à autenticação integrada com a conta institucional do Centro Paula Souza."
+            }
+          ]
+        },
+        {
+          "id": "como-sair-da-conta-com-seguran-a",
+          "key": "2.2.",
+          "title": "Como sair da conta com segurança",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Para encerrar sua sessão, clique sobre a sua foto de perfil no canto superior direito da barra roxa. No menu suspenso exibido com o seu nome, clique na opção em vermelho Sair."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_05.webp",
+              "width": 260,
+              "height": 275,
+              "caption": "Figura 5 — Menu do usuário no canto superior direito destacando a opção Sair."
+            }
+          ]
+        },
+        {
+          "id": "op-es-do-menu-lateral",
+          "key": "3.1.",
+          "title": "Opções do menu lateral",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique no ícone de menu (três linhas horizontais) no canto superior esquerdo da barra roxa para abrir a navegação principal. O perfil Superintendente / Coordenador possui acesso às seguintes seções:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Início: retorna à página inicial pública da plataforma.",
+                "Notícias e Artigos: acesso aos conteúdos informativos e textos publicados no portal.",
+                "Meu Aprendizado: expande as opções Meu Acesso (página pessoal de aprendizado), Trilhas Formativas, Simulador de Entrevista, Plataformas de Emprego e Meus Certificados.",
+                "Área da Unidade: painel principal de gestão da unidade escolar, com estatísticas, permissões de edição, cadastro de eventos e publicação de avisos.",
+                "Dashboard: Relatório da fonte de talentos com indicadores estratégicos de mercado baseados nos dados do LinkedIn."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_06.webp",
+              "width": 314,
+              "height": 319,
+              "caption": "Figura 6 — Menu lateral principal do perfil Superintendente / Coordenador (recolhido)."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_07.webp",
+              "width": 297,
+              "height": 512,
+              "caption": "Figura 7 — Menu lateral com o bloco 'Meu Aprendizado' expandido."
+            }
+          ]
+        },
+        {
+          "id": "estat-sticas-da-unidade-engajamento-e-ranking",
+          "key": "3.2.",
+          "title": "Estatísticas da Unidade, Engajamento e Ranking",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na parte superior da Área da Unidade, você visualiza o nome e endereço da unidade ativa (com seletor caso atue em mais de uma unidade) e três botões de gestão à direita: Permissões, + Novo Evento e Novo Aviso. Abaixo do cabeçalho, o painel exibe:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Estatísticas da Unidade: cartões com o total de Alunos Cadastrados e Professores Cadastrados na unidade.",
+                "Engajamento dos Alunos: gráfico mensal comparando Alunos Ativos, Trilhas Iniciadas e Trilhas Concluídas.",
+                "Alunos Mais Ativos: ranking dos estudantes com maior pontuação (XP) e número de trilhas concluídas, com link para 'Ver ranking completo'."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_08.webp",
+              "width": 1558,
+              "height": 1185,
+              "caption": "Figura 8 — Tela inicial da Área da Unidade: botões de gestão (Permissões, + Novo Evento e Novo Aviso), estatísticas, engajamento e ranking."
+            }
+          ]
+        },
+        {
+          "id": "abrir-e-visualizar-o-perfil",
+          "key": "5.1.",
+          "title": "Abrir e visualizar o perfil",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique na sua foto de perfil no canto superior direito da barra roxa e selecione Ver Perfil. A janela 'Meu Perfil' será aberta com duas abas: Editar Dados e Visualizar Perfil."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_22.webp",
+              "width": 1540,
+              "height": 749,
+              "caption": "Figura 22 — Menu da foto de perfil destacando a opção Ver Perfil."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_23.webp",
+              "width": 1540,
+              "height": 749,
+              "caption": "Figura 23 — Aba 'Visualizar Perfil' com resumo de dados, unidades vinculadas e redes sociais."
+            }
+          ]
+        },
+        {
+          "id": "editar-dados-foto-de-perfil-redes-sociais-e-senha",
+          "key": "5.2.",
+          "title": "Editar dados, foto de perfil, redes sociais e senha",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na aba Editar Dados, você pode atualizar seu Nome Completo, E-mail Pessoal e enviar uma nova Foto de Perfil (PNG, JPG ou GIF de até 5 MB). Campos institucionais bloqueados (como o E-mail Institucional e o CPF) permanecem protegidos contra edição manual."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_24.webp",
+              "width": 1540,
+              "height": 749,
+              "caption": "Figura 24 — Aba 'Editar Dados': informações básicas e upload de foto de perfil."
+            },
+            {
+              "type": "paragraph",
+              "text": "Rolando a janela para baixo, você pode cadastrar ou remover links das suas Redes Sociais (como LinkedIn, Instagram ou YouTube) e alterar sua senha de acesso. Ao concluir qualquer alteração, clique no botão roxo Salvar Alterações."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_25.webp",
+              "width": 1540,
+              "height": 749,
+              "caption": "Figura 25 — Cadastro de redes sociais, alteração de senha e botão Salvar Alterações."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "order": 2,
+      "group": "Gestão da Unidade",
+      "slug": "permissoes",
+      "route": "/superintendente/permissoes",
+      "title": "Permissões de Edição, Eventos e Avisos",
+      "summary": "Superintendentes e Coordenadores vinculados a mais de uma unidade do Centro Paula Souza podem alternar rapidamente o painel exibido. Clique sobre o nome da unidade (ao lado da seta suspensa) no cabeçalho da Área da Unidade para abrir o menu SUAS UNIDADES. A unidade ativa aparece destacada com um ícone de seleção roxo; basta clicar em outra unidade da lista para atualizar imediatamente os indicadores, permissões, eventos e avisos exibidos.",
+      "videos": [
+        "superintendente/superintendente-02-permissoes-de-edicao-e-unidade.mp4"
+      ],
+      "sections": [
+        {
+          "id": "trocar-de-unidade",
+          "key": "3.3.",
+          "title": "Trocar de Unidade",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Superintendentes e Coordenadores vinculados a mais de uma unidade do Centro Paula Souza podem alternar rapidamente o painel exibido. Clique sobre o nome da unidade (ao lado da seta suspensa) no cabeçalho da Área da Unidade para abrir o menu SUAS UNIDADES. A unidade ativa aparece destacada com um ícone de seleção roxo; basta clicar em outra unidade da lista para atualizar imediatamente os indicadores, permissões, eventos e avisos exibidos."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_09.webp",
+              "width": 648,
+              "height": 273,
+              "caption": "Figura 9 — Menu suspenso 'SUAS UNIDADES' para alternar entre as unidades vinculadas."
+            }
+          ]
+        },
+        {
+          "id": "gerenciar-permiss-es-de-edi-o-professores",
+          "key": "3.4.",
+          "title": "Gerenciar Permissões de Edição (Professores)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O botão Permissões (localizado no topo da Área da Unidade, ao lado de + Novo Evento) é um recurso exclusivo da gestão. É nesta tela que o Superintendente / Coordenador define quais professores da unidade terão permissão de edição para gerenciar e publicar eventos e avisos."
+            },
+            {
+              "type": "tip",
+              "text": "Regra de permissão para docentes Por padrão, o perfil do Professor só consegue criar e gerenciar eventos e avisos na Área da Unidade se o Superintendente (ou Coordenador) habilitar seu acesso na janela Permissões de Edição."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ao clicar em Permissões, a janela 'Permissões de Edição' exibe os seguintes controles:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Campo de busca: pesquise rapidamente um docente por nome, e-mail ou cargo ('Buscar por nome, email ou cargo...').",
+                "Marcar Todos / Desmarcar Todos: atalhos rápidos para conceder ou revogar o acesso de edição para toda a lista de uma só vez.",
+                "Seleção individual: clique sobre o cartão de cada professor (ou no círculo de seleção à direita) para ativar ou desativar a permissão. Usuários autorizados ficam marcados com o ícone de seleção roxo.",
+                "Resumo e confirmação: o rodapé informa quantos usuários estão com acesso ativo (ex.: '1 de 1 usuários com acesso'). Ao concluir os ajustes, clique em Salvar Permissões (ou em Cancelar para descartar)."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_10.webp",
+              "width": 612,
+              "height": 372,
+              "caption": "Figura 10 — Janela 'Permissões de Edição' para autorizar professores a gerenciar eventos e avisos da unidade."
+            }
+          ]
+        },
+        {
+          "id": "avisos-eventos-e-trilhas-mais-procuradas",
+          "key": "3.5.",
+          "title": "Avisos, Eventos e Trilhas Mais Procuradas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Rolando a Área da Unidade para baixo, você acompanha os blocos de Avisos e Comunicados (com botão + Novo Aviso), Eventos (com botão + Cadastrar Evento) e o ranking de Trilhas Mais Procuradas pelos estudantes da unidade."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_11.webp",
+              "width": 1558,
+              "height": 1367,
+              "caption": "Figura 11 — Parte inferior da Área da Unidade: Avisos e Comunicados, Eventos e Trilhas Mais Procuradas."
+            }
+          ]
+        },
+        {
+          "id": "cadastrar-evento",
+          "key": "3.6.",
+          "title": "Cadastrar Evento",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Para divulgar palestras, feiras de profissões, hackathons ou oficinas da unidade, clique em + Novo Evento (no topo da página) ou em + Cadastrar Evento (na seção Eventos). Na janela 'Cadastrar Evento', preencha:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Imagem do Evento (opcional): arraste ou clique para enviar uma imagem de capa (JPG, PNG, WEBP ou GIF até 5 MB).",
+                "Título do Evento * e Descrição *: nome do evento e resumo das atividades.",
+                "Data * e Hora *: dia (dd/mm/aaaa) e horário de realização.",
+                "Local *: espaço físico (ex.: Auditório, Laboratório) ou link da sala virtual."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Ao finalizar, clique no botão roxo Cadastrar Evento para publicar a atividade para os estudantes da unidade."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_12.webp",
+              "width": 544,
+              "height": 709,
+              "caption": "Figura 12 — Janela 'Cadastrar Evento' na Área da Unidade."
+            }
+          ]
+        },
+        {
+          "id": "publicar-novo-aviso",
+          "key": "3.7.",
+          "title": "Publicar Novo Aviso",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Para enviar comunicados importantes aos alunos (como prazos de inscrição, recados acadêmicos ou informes de estágio), clique em Novo Aviso (no topo) ou em + Novo Aviso (na seção Avisos e Comunicados). Na janela 'Novo Aviso', preencha:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Título * e Autor *: assunto do comunicado e responsável pela publicação (ex.: Superintendente, Coordenação ou nome do gestor).",
+                "Data * e Mensagem *: data de referência e texto completo do aviso.",
+                "Tipo: selecione a classificação visual do comunicado entre Informativo, Atenção ou Sucesso."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Clique em Publicar Aviso para disponibilizar o recado imediatamente no mural dos estudantes."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_13.webp",
+              "width": 468,
+              "height": 679,
+              "caption": "Figura 13 — Janela 'Novo Aviso' na Área da Unidade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "order": 3,
+      "group": "Inteligência de Mercado",
+      "slug": "dashboard-talentos",
+      "route": "/superintendente/dashboard-talentos",
+      "title": "Dashboard da Fonte de Talentos",
+      "summary": "Acessado pelo item Dashboard no menu lateral, o Relatório da fonte de talentos é um painel estratégico de inteligência de mercado. Todos os indicadores, gráficos e rankings exibidos neste painel são alimentados pela base de dados do LinkedIn (LinkedIn Talent Insights), apoiando Superintendentes e Coordenadores na tomada de decisão, no alinhamento pedagógico e no acompanhamento das demandas profissionais da região.",
+      "videos": [
+        "compartilhados/geral-01-dashboard-fonte-de-talentos.mp4"
+      ],
+      "sections": [
+        {
+          "id": "dashboard-relat-rio-da-fonte-de-talentos",
+          "key": "9.",
+          "title": "Dashboard: Relatório da Fonte de Talentos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acessado pelo item Dashboard no menu lateral, o Relatório da fonte de talentos é um painel estratégico de inteligência de mercado. Todos os indicadores, gráficos e rankings exibidos neste painel são alimentados pela base de dados do LinkedIn (LinkedIn Talent Insights), apoiando Superintendentes e Coordenadores na tomada de decisão, no alinhamento pedagógico e no acompanhamento das demandas profissionais da região."
+            },
+            {
+              "type": "tip",
+              "text": "Origem dos dados e navegação Os números apresentados no Dashboard têm como fonte oficial a base do LinkedIn (indicada no rodapé do menu lateral como 'Fonte: LinkedIn Talent Insights' com a data de atualização). Utilize o campo 'Buscar em todo o dashboard...' no topo para filtrar informações rapidamente e o menu lateral MÓDULOS à esquerda para alternar entre as 9 visões analíticas."
+            }
+          ]
+        },
+        {
+          "id": "vis-o-geral-indicadores-principais-e-insights-autom-ticos",
+          "key": "9.1.",
+          "title": "Visão Geral: Indicadores Principais e Insights Automáticos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O módulo Visão Geral reúne o resumo executivo do relatório: cabeçalho com os filtros ativos (escopo, país e data), oito Indicadores Principais (Competências Mapeadas, Anúncios de Vaga, Profissionais Mapeados, Média Gap de Gênero, Empresas Principais, Setores, Instituições de Ensino e Áreas de Estudo) e o bloco de Insights Automáticos destacando automaticamente o maior gap, competências emergentes, setores em alta e índices de desigualdade."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_49.webp",
+              "width": 1558,
+              "height": 1114,
+              "caption": "Figura 49 — Cabeçalho do Relatório da fonte de talentos, barra de busca e Indicadores Principais."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_50.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 50 — Insights Automáticos, Top Competências por Profissionais e Maior Demanda por Vagas."
+            },
+            {
+              "type": "paragraph",
+              "text": "Rolando a Visão Geral até a base, o painel exibe também a Distribuição por Formação (Nível Técnico, Doutorado, Bacharelado, MBA e Mestrado), os Top Cargos mais comuns no mercado e o quadro de Mudanças de Localidade (saldo de ganhos e perdas de profissionais por região)."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_51.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 51 — Distribuição por Formação, Top Cargos e Mudanças de Localidade na Visão Geral."
+            }
+          ]
+        },
+        {
+          "id": "compet-ncias-e-demanda",
+          "key": "9.2.",
+          "title": "Competências e Demanda",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No módulo Competências, você pode pesquisar uma habilidade específica e alternar a métrica entre Profissionais, Vagas, Talentos ou % Total. A tela compara lado a lado as Competências Comuns (ranking filtrável e ordenável) e as Competências Emergentes (habilidades com maior crescimento percentual em 1 ano)."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_52.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 52 — Módulo 'Competências': Competências Comuns e Competências Emergentes."
+            },
+            {
+              "type": "paragraph",
+              "text": "No módulo Demanda, o painel evidencia a pressão de contratação por área por meio de dois gráficos complementares: Áreas com Maior Volume de Contratações e Demanda Bruta por Vagas."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_53.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 53 — Módulo 'Demanda': volume de contratações e demanda bruta por vagas."
+            }
+          ]
+        },
+        {
+          "id": "g-nero-setores-e-localidades",
+          "key": "9.3.",
+          "title": "Gênero, Setores e Localidades",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O módulo Gênero apresenta a Distribuição Geral por Gênero (percentuais Feminino e Masculino) em gráfico de rosca. O módulo Setores permite filtrar os segmentos por intensidade de demanda (Todas, Muito alta, Alta, Moderada e Nível baixo), exibindo número de profissionais, vagas, variação e distribuição por gênero em cada setor. Já o módulo Localidades consolida os dados regionais com tabela comparativa e ranking de Top Localidades."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_54.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 54 — Módulo 'Gênero': distribuição geral por gênero."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_55.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 55 — Módulo 'Setores': filtros por demanda e análise comparativa por setor."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_56.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 56 — Módulo 'Localidades': dados regionais e Top Localidades."
+            }
+          ]
+        },
+        {
+          "id": "empresas-e-educa-o",
+          "key": "9.4.",
+          "title": "Empresas e Educação",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O módulo Empresas destaca os Principais Empregadores (com volume de profissionais, vagas abertas, taxa de crescimento e rotatividade), além dos gráficos de Profissionais por Empresa e Rotatividade por Empresa (%). O módulo Educação relaciona as principais Instituições de Ensino (universidades e escolas técnicas, com profissionais, recém-formados e contratações) e o ranking de Áreas de Estudo mais representativas."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_57.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 57 — Módulo 'Empresas': principais empregadores, profissionais e rotatividade."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_58.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 58 — Módulo 'Educação': Instituições de Ensino e Áreas de Estudo."
+            }
+          ]
+        },
+        {
+          "id": "propostas-de-valor",
+          "key": "9.5.",
+          "title": "Propostas de Valor",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O módulo Propostas revela o que os profissionais mais valorizam no mercado de trabalho (como remuneração e benefícios, equilíbrio entre vida pessoal e trabalho e horário flexível), trazendo o gráfico Consenso — Top 3 e o quadro Análise com a interpretação automática das principais prioridades e tendências."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_59.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 59 — Módulo 'Propostas': Propostas de Valor, Consenso Top 3 e interpretação dos dados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "order": 4,
+      "group": "Meu Acesso e Perfil",
+      "slug": "meu-acesso",
+      "route": "/superintendente/meu-acesso",
+      "title": "Meu Acesso, Botão do Pânico e Avatar",
+      "summary": "Pelo menu lateral em Meu Aprendizado > Meu Acesso, o Superintendente / Coordenador abre sua página pessoal de aprendizado (/perfil), reunindo seu progresso nas trilhas, Botão do Pânico, avatar, eventos, avisos, mapa de empresas próximas e vínculos institucionais.",
+      "videos": [
+        "aluno/aluno-06-avatar.mp4"
+      ],
+      "sections": [
+        {
+          "id": "meu-acesso-e-bot-o-do-p-nico",
+          "key": "4.",
+          "title": "Meu Acesso e Botão do Pânico",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pelo menu lateral em Meu Aprendizado > Meu Acesso, o Superintendente / Coordenador abre sua página pessoal de aprendizado (/perfil), reunindo seu progresso nas trilhas, Botão do Pânico, avatar, eventos, avisos, mapa de empresas próximas e vínculos institucionais."
+            }
+          ]
+        },
+        {
+          "id": "cabe-alho-do-perfil-pontua-o-e-bot-o-do-p-nico",
+          "key": "4.1.",
+          "title": "Cabeçalho do perfil, pontuação e Botão do Pânico",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No topo da tela Meu Acesso, você encontra sua foto de perfil, nome completo, total de Pontos acumulados, o Botão do Pânico, o cartão do seu Avatar (com barra de XP e botão Alterar Avatar) e o atalho de Insígnias."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_14.webp",
+              "width": 1600,
+              "height": 716,
+              "caption": "Figura 14 — Cabeçalho da tela pessoal em Meu Aprendizado > Meu Acesso."
+            },
+            {
+              "type": "paragraph",
+              "text": "Logo abaixo do seu nome e da pontuação, ao lado da foto de perfil, fica localizado o Botão do Pânico. Ao clicar nele, a plataforma exibe trilhas específicas que merecem atenção imediata, sugeridas para o seu perfil com foco em competências complementares (como soft skills e temas transversais), de forma independente das trilhas regulares."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_15.webp",
+              "width": 650,
+              "height": 190,
+              "caption": "Figura 15 — Localização do Botão do Pânico no cabeçalho do perfil."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_16.webp",
+              "width": 1151,
+              "height": 638,
+              "caption": "Figura 16 — Janela 'Trilhas Específicas' aberta a partir do Botão do Pânico."
+            }
+          ]
+        },
+        {
+          "id": "minhas-trilhas-em-andamento-eventos-e-avisos",
+          "key": "4.2.",
+          "title": "Minhas Trilhas em Andamento, Eventos e Avisos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Logo abaixo do cabeçalho, a seção Minhas Trilhas em Andamento mostra os cursos iniciados ou concluídos, exibindo o percentual de progresso e os botões Continuar ou Revisar Conteúdo. O cartão '+ Buscar Mais Trilhas' leva diretamente ao catálogo completo de formações."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_17.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 17 — Seção 'Minhas Trilhas em Andamento' na tela Meu Acesso."
+            },
+            {
+              "type": "paragraph",
+              "text": "Descendo a página, você visualiza a seção Eventos (com atividades programadas na unidade) e a seção Avisos e Comunicados, onde aparecem os informes publicados para a comunidade escolar."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_18.webp",
+              "width": 1600,
+              "height": 781,
+              "caption": "Figura 18 — Seção 'Eventos' exibindo atividades programadas na unidade."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_19.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 19 — Seção 'Avisos e Comunicados' com informes da unidade."
+            }
+          ]
+        },
+        {
+          "id": "empresas-pr-ximas-a-voc-v-nculos-e-ins-gnias",
+          "key": "4.3.",
+          "title": "Empresas Próximas a Você, Vínculos e Insígnias",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na parte inferior da tela, a seção Empresas Próximas a Você permite pesquisar uma cidade, bairro ou endereço para visualizar no mapa interativo as empresas parceiras cadastradas na região. Mais abaixo, a seção Vínculos lista as unidades do Centro Paula Souza às quais você está associado, seguida pelo resumo de Insígnias e Recompensas."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_20.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 20 — Mapa interativo de 'Empresas Próximas a Você' e lista de empresas parceiras."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_21.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 21 — Seções 'Vínculos' institucionais e 'Insígnias e Recompensas' no rodapé."
+            }
+          ]
+        },
+        {
+          "id": "alterar-o-avatar",
+          "key": "5.3.",
+          "title": "Alterar o Avatar",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na tela Meu Acesso, dentro do cartão central do avatar, clique no botão roxo Alterar Avatar. Selecione o personagem desejado na janela de opções disponíveis e clique em Confirmar para aplicar a mudança imediatamente."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_26.webp",
+              "width": 1600,
+              "height": 716,
+              "caption": "Figura 26 — Botão 'Alterar Avatar' na tela Meu Acesso."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_27.webp",
+              "width": 1028,
+              "height": 988,
+              "caption": "Figura 27 — Janela de seleção de avatar com o botão de confirmação destacado."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_28.webp",
+              "width": 1600,
+              "height": 716,
+              "caption": "Figura 28 — Novo avatar aplicado no cartão do perfil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "order": 5,
+      "group": "Aperfeiçoamento e Apoio",
+      "slug": "trilhas",
+      "route": "/superintendente/trilhas",
+      "title": "Trilhas Formativas e Quiz",
+      "summary": "Acesse Meu Aprendizado > Trilhas Formativas no menu lateral. Na página 'Encontre Sua Próxima Trilha', utilize a barra de busca para pesquisar pelo título da formação ou clique nos filtros de Eixos Temáticos para refinar os resultados.",
+      "videos": [
+        "aluno/aluno-07-trilhas-formativas.mp4",
+        "aluno/aluno-08-buscando-e-iniciando-trilha.mp4",
+        "aluno/aluno-09-respondendo-quiz.mp4"
+      ],
+      "sections": [
+        {
+          "id": "buscar-e-filtrar-trilhas-formativas",
+          "key": "6.1.",
+          "title": "Buscar e filtrar Trilhas Formativas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acesse Meu Aprendizado > Trilhas Formativas no menu lateral. Na página 'Encontre Sua Próxima Trilha', utilize a barra de busca para pesquisar pelo título da formação ou clique nos filtros de Eixos Temáticos para refinar os resultados."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_29.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 29 — Catálogo de Trilhas Formativas com barra de busca e filtros por Eixos Temáticos."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_30.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 30 — Cartões de trilhas disponíveis com carga horária estimada e botões Detalhes e Iniciar."
+            }
+          ]
+        },
+        {
+          "id": "visualizar-detalhes-da-trilha-e-assistir-s-videoaulas",
+          "key": "6.2.",
+          "title": "Visualizar detalhes da trilha e assistir às videoaulas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique em Detalhes em qualquer trilha para consultar a descrição completa, a carga horária e a estrutura de módulos antes de começar. Para iniciar o estudo, clique em Iniciar Trilha (ou Iniciar diretamente no cartão). Na tela de aula, o player de vídeo ocupa a área principal e o menu à direita lista as seções, aulas e atividades de avaliação."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_31.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 31 — Janela de detalhes da trilha com botão para iniciar a formação."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_32.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 32 — Player de videoaula e navegação lateral pelas seções da trilha."
+            }
+          ]
+        },
+        {
+          "id": "responder-ao-quiz-e-concluir-se-es",
+          "key": "6.3.",
+          "title": "Responder ao Quiz e concluir seções",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ao finalizar os vídeos de uma seção, clique no item Quiz na barra lateral para testar seus conhecimentos. Selecione a alternativa correta em cada questão e confirme sua resposta. Ao término do questionário, a plataforma exibe o resumo de desempenho e marca a seção como concluída."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_33.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 33 — Acesso ao Quiz no menu lateral da trilha."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_34.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 34 — Tela de questão do Quiz com alternativa respondida."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_35.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 35 — Resumo de finalização do Quiz."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_36.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 36 — Confirmação de seção concluída na trilha."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "order": 6,
+      "group": "Aperfeiçoamento e Apoio",
+      "slug": "certificados",
+      "route": "/superintendente/certificados",
+      "title": "Meus Certificados",
+      "summary": "Pelo menu lateral em Meu Aprendizado > Meus Certificados, você consulta e gerencia todos os certificados conquistados após a conclusão das trilhas formativas na plataforma. Enquanto nenhuma formação elegível tiver sido concluída, a tela permanece vazia aguardando a emissão dos primeiros certificados.",
+      "videos": [
+        "aluno/aluno-10-meus-certificados.mp4"
+      ],
+      "sections": [
+        {
+          "id": "meus-certificados",
+          "key": "6.4.",
+          "title": "Meus Certificados",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pelo menu lateral em Meu Aprendizado > Meus Certificados, você consulta e gerencia todos os certificados conquistados após a conclusão das trilhas formativas na plataforma. Enquanto nenhuma formação elegível tiver sido concluída, a tela permanece vazia aguardando a emissão dos primeiros certificados."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_37.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 37 — Tela 'Meus Certificados' para consulta de certificações obtidas nas trilhas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "order": 7,
+      "group": "Aperfeiçoamento e Apoio",
+      "slug": "simulador",
+      "route": "/superintendente/simulador",
+      "title": "Simulador de Entrevistas e Libras",
+      "summary": "Acessado em Meu Aprendizado > Simulador de Entrevista, o simulador conduz uma entrevista interativa por chat com inteligência artificial. É possível testar o fluxo clicando em Começar Entrevista, responder às perguntas de simulação e, ao final, analisar o relatório gerado com pontuação geral, avaliação por dimensões e plano de melhoria.",
+      "videos": [
+        "aluno/aluno-11-simulador-de-entrevistas.mp4",
+        "aluno/aluno-12-simulador-de-entrevistas-libras.mp4"
+      ],
+      "sections": [
+        {
+          "id": "simulador-de-entrevista-com-ia",
+          "key": "7.1.",
+          "title": "Simulador de Entrevista com IA",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acessado em Meu Aprendizado > Simulador de Entrevista, o simulador conduz uma entrevista interativa por chat com inteligência artificial. É possível testar o fluxo clicando em Começar Entrevista, responder às perguntas de simulação e, ao final, analisar o relatório gerado com pontuação geral, avaliação por dimensões e plano de melhoria."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_38.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 38 — Tela de abertura do Simulador de Entrevista com botão para iniciar."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_39.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 39 — Interação por chat durante a simulação de entrevista."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_40.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 40 — Relatório de feedback com pontuação geral da entrevista simulada."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_41.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 41 — Avaliação detalhada por competências e dimensões."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_42.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 42 — Plano de melhoria sugerido pela plataforma ao final da simulação."
+            }
+          ]
+        },
+        {
+          "id": "acessibilidade-em-libras-vlibras",
+          "key": "7.2.",
+          "title": "Acessibilidade em Libras (VLibras)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Em diversas telas da plataforma, o botão azul do VLibras permanece fixo na lateral direita. Ao clicá-lo, um intérprete virtual traduz os textos selecionados para a Língua Brasileira de Sinais (Libras), recurso essencial para a acessibilidade na unidade."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_43.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 43 — Botão flutuante do VLibras na lateral direita da interface."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_44.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 44 — Janela do intérprete virtual VLibras traduzindo o conteúdo da tela."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "order": 8,
+      "group": "Aperfeiçoamento e Apoio",
+      "slug": "plataformas-emprego",
+      "route": "/superintendente/plataformas-emprego",
+      "title": "Plataformas de Emprego",
+      "summary": "Acessada em Meu Aprendizado > Plataformas de Emprego, esta página reúne atalhos diretos para seis portais externos de vagas e estágios, acompanhados de um bloco expansível com dicas práticas para construir um bom currículo e perfil profissional.",
+      "videos": [
+        "aluno/aluno-13-plataformas-de-emprego.mp4"
+      ],
+      "sections": [
+        {
+          "id": "plataformas-de-emprego",
+          "key": "7.3.",
+          "title": "Plataformas de Emprego",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acessada em Meu Aprendizado > Plataformas de Emprego, esta página reúne atalhos diretos para seis portais externos de vagas e estágios, acompanhados de um bloco expansível com dicas práticas para construir um bom currículo e perfil profissional."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_45.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 45 — Diretório de Plataformas de Emprego parceiras e portais externos."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_46.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 46 — Dicas práticas para melhorar o perfil profissional nas plataformas de vagas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "superintendente",
+      "profileLabel": "Superintendente / Coordenador",
+      "order": 9,
+      "group": "Conteúdo",
+      "slug": "noticias-e-artigos",
+      "route": "/superintendente/noticias-e-artigos",
+      "title": "Notícias e Artigos",
+      "summary": "As seções Notícias e Artigos, acessíveis diretamente pelo menu lateral, mantêm a gestão e a coordenação atualizadas sobre novidades da plataforma, oportunidades, eventos e temas relevantes sobre educação, tecnologia e mercado de trabalho.",
+      "videos": [
+        "aluno/aluno-14-noticias-e-artigos.mp4"
+      ],
+      "sections": [
+        {
+          "id": "not-cias-e-artigos",
+          "key": "8.",
+          "title": "Notícias e Artigos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "As seções Notícias e Artigos, acessíveis diretamente pelo menu lateral, mantêm a gestão e a coordenação atualizadas sobre novidades da plataforma, oportunidades, eventos e temas relevantes sobre educação, tecnologia e mercado de trabalho."
+            }
+          ]
+        },
+        {
+          "id": "not-cias",
+          "key": "8.1.",
+          "title": "Notícias",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A tela Notícias concentra comunicados, lançamentos de trilhas, feiras de oportunidades e parcerias do Centro Paula Souza. Utilize a barra de busca ('Buscar notícias...') ou os filtros por categoria (Carreira, Educação, Eventos, Pesquisa e Tecnologia) para localizar rapidamente publicações de interesse e clique em 'Ler mais' para abrir o texto completo."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_47.webp",
+              "width": 1558,
+              "height": 983,
+              "caption": "Figura 47 — Tela 'Notícias' com campo de pesquisa, filtros por categoria e listagem de publicações."
+            }
+          ]
+        },
+        {
+          "id": "artigos",
+          "key": "8.2.",
+          "title": "Artigos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A tela Artigos disponibiliza leituras aprofundadas sobre desenvolvimento profissional, gestão de carreira, competências socioemocionais e tendências tecnológicas, servindo como material de atualização e referência para ações pedagógicas na unidade."
+            },
+            {
+              "type": "image",
+              "src": "images/superintendente/superintendente_fig_48.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 48 — Tela 'Artigos' com busca, filtros e cartões de leitura."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

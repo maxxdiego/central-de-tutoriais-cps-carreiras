@@ -1,0 +1,1142 @@
+{
+  "profile": "aluno",
+  "label": "Aluno / Egresso",
+  "downloads": {
+    "docx": "manuais/Manual_CPS_Carreiras_Aluno.docx",
+    "pdf": "manuais/Manual_CPS_Carreiras_Aluno.pdf"
+  },
+  "pages": [
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 1,
+      "group": "Primeiros Passos",
+      "slug": "login",
+      "route": "/aluno/login",
+      "title": "Apresentação e Login",
+      "summary": "Antes mesmo de fazer login, a página pública do CPS Carreiras apresenta os principais recursos de orientação profissional, notícias e informações essenciais para os estudantes do Centro Paula Souza.",
+      "videos": [
+        "aluno/aluno-01-apresentacao.mp4",
+        "aluno/aluno-02-login.mp4"
+      ],
+      "sections": [
+        {
+          "id": "conhecendo-a-p-gina-de-apresenta-o-do-portal",
+          "key": "1.",
+          "title": "Conhecendo a Página de Apresentação do Portal",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Antes mesmo de fazer login, a página pública do CPS Carreiras apresenta os principais recursos de orientação profissional, notícias e informações essenciais para os estudantes do Centro Paula Souza."
+            }
+          ]
+        },
+        {
+          "id": "cabe-alho-superior-e-banner-principal",
+          "key": "1.1.",
+          "title": "Cabeçalho superior e banner principal",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ao acessar o endereço da plataforma (plataformacarreiras.cps.sp.gov.br), você verá o banner institucional \"Seu futuro começa aqui.\" e a barra superior roxa fixa, que reúne:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Menu lateral (ícone ☰ à esquerda): permite navegar rapidamente pelas áreas públicas do portal.",
+                "Alternância de tema (ícone de sol/lua à direita): muda toda a interface entre Modo Claro e Modo Escuro.",
+                "Botão \"Entrar\" (canto superior direito): abre a janela de acesso à sua conta."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_01.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 1.1: Topo da página de apresentação do CPS Carreiras com destaque nos controles de tema e botão \"Entrar\"."
+            }
+          ]
+        },
+        {
+          "id": "recursos-dispon-veis-para-o-estudante",
+          "key": "1.2.",
+          "title": "Recursos disponíveis para o estudante",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Rolando a página para baixo, você encontra a visão geral do que poderá fazer no sistema (Trilha Profissional, Trilhas de Carreiras, Crie seu futuro, Mapeamento de Carreira - CPS, GPS e Mapa e Portal Completo) além das Últimas Notícias do portal."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_02.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 1.2: Grade de funcionalidades disponíveis para o estudante na página de apresentação."
+            }
+          ]
+        },
+        {
+          "id": "alternando-entre-modo-claro-e-modo-escuro",
+          "key": "1.3.",
+          "title": "Alternando entre Modo Claro e Modo Escuro",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Caso prefira estudar à noite ou com menor brilho na tela, clique no ícone de sol no canto superior direito da barra roxa. A plataforma mudará imediatamente para o Modo Escuro (o ícone passa a ser uma lua). Para voltar ao Modo Claro, basta clicar nele novamente."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_03.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 1.3: Plataforma com o Modo Escuro ativado pelo ícone de lua no canto superior direito."
+            }
+          ]
+        },
+        {
+          "id": "acesso-conta-login-e-sa-da-segura",
+          "key": "2.",
+          "title": "Acesso à Conta (Login e Saída Segura)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Para acessar suas trilhas, seu perfil e as ferramentas com inteligência artificial, você precisa entrar com sua conta de estudante."
+            }
+          ]
+        },
+        {
+          "id": "abrir-a-janela-acesse-sua-conta",
+          "key": "2.1.",
+          "title": "Abrir a janela \"Acesse sua conta\"",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na barra roxa superior da tela inicial, clique no botão branco \"Entrar\" (canto superior direito). A janela \"Acesse sua conta\" será exibida no centro da tela."
+            }
+          ]
+        },
+        {
+          "id": "escolher-a-forma-de-login",
+          "key": "2.2.",
+          "title": "Escolher a forma de login",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Você pode autenticar sua conta de duas formas:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Com e-mail e senha cadastrados: digite seu endereço de e-mail no primeiro campo, informe sua senha no segundo campo (use o ícone de olho à direita caso queira conferir a digitação) e clique no botão roxo \"Entrar\".",
+                "Com E-mail Institucional: a opção \"E-mail Institucional\" (com o ícone da Microsoft), na parte inferior da janela, tem como objetivo permitir o acesso direto utilizando sua conta institucional do Centro Paula Souza."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_04.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 2.1: Janela \"Acesse sua conta\" com opções de acesso por e-mail/senha ou E-mail Institucional."
+            },
+            {
+              "type": "tip",
+              "text": "Cuidados importantes no login • Lembrar-me: marque esta opção apenas em seu celular ou computador pessoal. • Esqueceu a senha?: caso não lembre sua senha de acesso, o link \"Esqueceu a senha?\" (abaixo do campo de senha) tem como objetivo iniciar a recuperação de acesso à sua conta."
+            }
+          ]
+        },
+        {
+          "id": "como-sair-da-sua-conta-ao-terminar",
+          "key": "2.3.",
+          "title": "Como sair da sua conta ao terminar",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Sempre que usar um computador compartilhado (como nos laboratórios da Etec ou Fatec), encerre sua sessão ao terminar: clique na sua foto circular no canto superior direito da barra roxa e clique em \"Sair\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_05.webp",
+              "width": 260,
+              "height": 275,
+              "caption": "Figura 2.2: Menu do usuário no canto superior direito com destaque na opção \"Sair\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 2,
+      "group": "Primeiros Passos",
+      "slug": "mapeamento",
+      "route": "/aluno/mapeamento",
+      "title": "Mapeamento de Carreira",
+      "summary": "No seu primeiro login (ou enquanto o mapeamento ainda não tiver sido concluído), a plataforma convida você a realizar o Mapeamento de Carreira. Essa etapa gratuita leva cerca de 10 minutos e usa inteligência artificial para identificar sua paixão, missão, profissão e vocação, personalizando as trilhas recomendadas no seu painel.",
+      "videos": [
+        "aluno/aluno-03-mapeamento-de-carreira.mp4"
+      ],
+      "sections": [
+        {
+          "id": "primeiro-acesso-e-mapeamento-de-carreira-com-ia",
+          "key": "3.",
+          "title": "Primeiro Acesso e Mapeamento de Carreira com IA",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No seu primeiro login (ou enquanto o mapeamento ainda não tiver sido concluído), a plataforma convida você a realizar o Mapeamento de Carreira. Essa etapa gratuita leva cerca de 10 minutos e usa inteligência artificial para identificar sua paixão, missão, profissão e vocação, personalizando as trilhas recomendadas no seu painel."
+            }
+          ]
+        },
+        {
+          "id": "iniciar-o-mapeamento-no-aviso-de-primeiro-acesso",
+          "key": "3.1.",
+          "title": "Iniciar o mapeamento no aviso de primeiro acesso",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Assim que a janela \"Mapeamento de Carreira - CPS\" aparecer sobre o seu painel, clique no botão roxo \"Iniciar\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_06.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 3.1: Janela inicial do Mapeamento de Carreira - CPS com destaque no botão \"Iniciar\"."
+            }
+          ]
+        },
+        {
+          "id": "ler-as-orienta-es-da-ia-e-confirmar-que-est-pronto",
+          "key": "3.2.",
+          "title": "Ler as orientações da IA e confirmar que está pronto",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Você será levado à tela \"Vamos descobrir seu caminho juntos?\". Leia a mensagem de boas-vindas do assistente virtual: não há respostas certas ou erradas, e você poderá escolher mais de uma opção em cada pergunta. Clique no botão roxo \"Estou pronto!\" e, na introdução do primeiro bloco, clique em \"Continuar\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_07.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 3.2: Boas-vindas da IA do Mapeamento de Carreira com destaque no botão \"Estou pronto!\"."
+            }
+          ]
+        },
+        {
+          "id": "selecionar-suas-alternativas-nos-blocos-de-perguntas",
+          "key": "3.3.",
+          "title": "Selecionar suas alternativas nos blocos de perguntas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "As perguntas são organizadas em blocos temáticos (como \"BLOCO 1 – O QUE ME INTERESSA\"). Para responder a cada questão:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Marque uma ou mais opções: clique sobre os cards das alternativas (de A a I) com as quais você mais se identifica. Os cards escolhidos ficam destacados com borda roxa.",
+                "Confirme sua resposta: role até o final das alternativas da pergunta e clique no botão roxo \"Confirmar alternativa\" (o botão mostra quantas opções você marcou).",
+                "Avance entre os blocos: ao terminar as perguntas de um bloco, clique no botão verde \"Próximo bloco →\" até concluir todo o questionário."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_08.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 3.3: Exemplo de pergunta do Bloco 1 com a alternativa \"A\" selecionada."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_09.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 3.4: Botão \"Confirmar 1 alternativa\" habilitado ao final da lista de opções."
+            }
+          ]
+        },
+        {
+          "id": "conferir-seu-resultado-e-salvar-o-mapeamento",
+          "key": "3.4.",
+          "title": "Conferir seu resultado e salvar o mapeamento",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ao concluir todos os blocos, a IA apresenta o cartão \"Seu Perfil de Carreira\" com o ranking dos eixos tecnológicos de maior afinidade (destacados com medalhas de 1º, 2º e 3º lugar) e o quadro \"Próximos passos recomendados\"."
+            },
+            {
+              "type": "paragraph",
+              "text": "Para gravar seu perfil e liberar sua área do estudante personalizada, clique no botão roxo de finalização na base da tela para concluir o Mapeamento de Carreira e salvar suas respostas."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_10.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 3.5: Resultado do Mapeamento de Carreira por eixo de afinidade e botão de finalização para salvar as respostas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 3,
+      "group": "Primeiros Passos",
+      "slug": "pagina-inicial",
+      "route": "/aluno/pagina-inicial",
+      "title": "Página Inicial e Meu Acesso",
+      "summary": "Clicando no ícone de menu hambúrguer (☰) no canto superior esquerdo da barra roxa, você acessa todas as áreas disponíveis para o perfil Aluno: \"Início\", \"Notícias\", \"Artigos\", o grupo \"Meu Aprendizado\" (com \"Meu Acesso\", \"Trilhas Formativas\", \"Simulador de Entrevista\", \"Plataformas de Emprego\" e \"Meus Certificados\") e \"Área da Unidade\".",
+      "videos": [
+        "aluno/aluno-04-pagina-inicial.mp4"
+      ],
+      "sections": [
+        {
+          "id": "conhecendo-o-menu-lateral-de-navega-o",
+          "key": "4.1.",
+          "title": "Conhecendo o menu lateral de navegação",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clicando no ícone de menu hambúrguer (☰) no canto superior esquerdo da barra roxa, você acessa todas as áreas disponíveis para o perfil Aluno: \"Início\", \"Notícias\", \"Artigos\", o grupo \"Meu Aprendizado\" (com \"Meu Acesso\", \"Trilhas Formativas\", \"Simulador de Entrevista\", \"Plataformas de Emprego\" e \"Meus Certificados\") e \"Área da Unidade\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_11.webp",
+              "width": 271,
+              "height": 392,
+              "caption": "Figura 4.1: Menu lateral de navegação do perfil Aluno com o grupo \"Meu Aprendizado\" expandido."
+            }
+          ]
+        },
+        {
+          "id": "painel-superior-de-perfil-gamifica-o-e-trilhas-conectadas-ao-seu-futuro",
+          "key": "4.2.",
+          "title": "Painel superior de perfil, gamificação e Trilhas Conectadas ao Seu Futuro",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na faixa cinza superior da Página Inicial (Meu Acesso), você visualiza quatro blocos principais:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Identificação e Pontos (esquerda): sua foto, nome, pontuação acumulada e o \"Botão do Pânico\".",
+                "Card Perfil Público e Avatar (centro): seu personagem ilustrado atual, barra de experiência (XP) e o botão \"Alterar Avatar\".",
+                "Insígnias Autoconhecimento (centro-direita): escudos conquistados (como Criatividade, Organização, Empatia e Educação).",
+                "Redes Sociais (direita): atalhos para os perfis sociais que você cadastrou."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Logo abaixo fica a vitrine \"Trilhas Conectadas ao Seu Futuro\", com cursos recomendados sob medida para o seu perfil (use \"Detalhes\" para ver o programa da trilha, \"Iniciar\" para começar ou o card \"+ Carregar Mais Trilhas\" para ver novas sugestões)."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_12.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 4.2: Visão superior da Página Inicial do Estudante e vitrine \"Trilhas Conectadas ao Seu Futuro\"."
+            }
+          ]
+        },
+        {
+          "id": "minhas-trilhas-em-andamento",
+          "key": "4.4.",
+          "title": "Minhas Trilhas em Andamento",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na seção \"Minhas Trilhas em Andamento\", você acompanha a barra percentual de progresso dos cursos que já iniciou. Clique em \"Continuar\" para retomar de onde parou, em \"Revisar Conteúdo\" nas trilhas com 100% concluído, ou no card \"+ Buscar Mais Trilhas\" para abrir o catálogo completo."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_15.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 4.5: Seção \"Minhas Trilhas em Andamento\" com indicador de progresso e atalho \"+ Buscar Mais Trilhas\"."
+            }
+          ]
+        },
+        {
+          "id": "eventos-da-unidade-e-avisos-e-comunicados",
+          "key": "4.5.",
+          "title": "Eventos da unidade e Avisos e Comunicados",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Rolando a página, você acompanha a programação da sua Etec ou Fatec:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Eventos: exibe cards de atividades como Hackathons e Feiras de Carreiras, informando status (ex.: \"Em breve\"), data, horário, unidade e local.",
+                "Avisos e Comunicados: traz lembretes oficiais publicados pela secretaria ou coordenação da sua unidade (como prazos de inscrição)."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_16.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 4.6: Seção \"Eventos\" exibindo atividades programadas na unidade do estudante."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_17.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 4.7: Seção \"Avisos e Comunicados\" com informativos da unidade."
+            }
+          ]
+        },
+        {
+          "id": "mapa-empresas-pr-ximas-a-voc",
+          "key": "4.6.",
+          "title": "Mapa \"Empresas Próximas a Você\"",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Na seção \"Empresas Próximas a Você\", a plataforma usa geolocalização para mostrar empresas parceiras na sua região. Você pode digitar um local específico no campo \"Pesquisar cidade, bairro ou endereço...\" e clicar em \"Pesquisar\", usar os botões \"+\" e \"-\" para ajustar o zoom do mapa ou clicar em \"Atualizar\" no canto superior direito da seção."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_18.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 4.8: Mapa interativo \"Empresas Próximas a Você\" e painel lateral de empresas parceiras."
+            }
+          ]
+        },
+        {
+          "id": "v-nculos-escolares-e-conquistas",
+          "key": "4.7.",
+          "title": "Vínculos escolares e conquistas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No final da Página Inicial, você confere o card \"Vínculos e cursos\" (mostrando sua unidade, curso, turno, situação \"Em Curso\" e o botão \"Ver Unidade →\") e o resumo numérico das suas conquistas e pontos acumulados."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_19.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 4.9: Seção \"Vínculos e cursos\" e resumo de conquistas na base da Página Inicial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 4,
+      "group": "Meu Perfil",
+      "slug": "perfil",
+      "route": "/aluno/perfil",
+      "title": "Editar Perfil e Redes Sociais",
+      "summary": "Clique na sua foto circular no canto superior direito da barra roxa e selecione \"Ver Perfil\". A janela \"Meu Perfil\" abrirá na aba \"Visualizar Perfil\", mostrando seu resumo de identificação, a lista \"Minhas Matrículas\" (curso, unidade, eixo e turno) e os cards de \"Redes Sociais\" cadastradas.",
+      "videos": [
+        "aluno/aluno-05-perfil.mp4"
+      ],
+      "sections": [
+        {
+          "id": "como-visualizar-seus-dados-e-matr-culas",
+          "key": "5.1.",
+          "title": "Como visualizar seus dados e matrículas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique na sua foto circular no canto superior direito da barra roxa e selecione \"Ver Perfil\". A janela \"Meu Perfil\" abrirá na aba \"Visualizar Perfil\", mostrando seu resumo de identificação, a lista \"Minhas Matrículas\" (curso, unidade, eixo e turno) e os cards de \"Redes Sociais\" cadastradas."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_20.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 5.1: Menu superior direito aberto com destaque na opção \"Ver Perfil\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_21.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 5.2: Janela \"Meu Perfil\" na aba \"Visualizar Perfil\"."
+            }
+          ]
+        },
+        {
+          "id": "como-editar-dados-pessoais-foto-redes-sociais-e-senha",
+          "key": "5.2.",
+          "title": "Como editar dados pessoais, foto, redes sociais e senha",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dentro da janela \"Meu Perfil\", clique na aba \"Editar Dados\" (à esquerda). Nela você pode ajustar quatro blocos:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Informações Básicas: atualize seu \"Nome Completo\" e \"Email Pessoal\". Os campos \"Email Institucional\" e \"CPF\" são vinculados ao cadastro oficial do CPS e ficam bloqueados para edição.",
+                "Foto de Perfil: clique na área tracejada \"Upload de Foto\" (ou arraste uma imagem PNG, JPG ou GIF de até 5 MB), cole um endereço em \"Ou use uma URL\" ou clique no ícone vermelho de lixeira sobre a foto atual para removê-la.",
+                "Redes Sociais: clique no botão roxo \"+ Adicionar\" para incluir novos links (como LinkedIn, Instagram ou YouTube) ou use o ícone de lixeira em um card existente para excluí-lo.",
+                "Alterar Senha: para trocar sua senha, preencha \"Nova Senha\" e \"Confirmar Nova Senha\". Caso não queira mudar a senha, basta deixar os dois campos em branco."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Após revisar as alterações, clique no botão roxo \"Salvar Alterações\" na base da janela."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_22.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 5.3: Aba \"Editar Dados\" exibindo Informações Básicas e Foto de Perfil."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_23.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 5.4: Parte inferior da aba \"Editar Dados\" com destaque em \"+ Adicionar\" (Redes Sociais), troca de senha e \"Salvar Alterações\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 5,
+      "group": "Meu Perfil",
+      "slug": "avatar",
+      "route": "/aluno/avatar",
+      "title": "Personalizar Avatar",
+      "summary": "Além da sua foto de perfil, você pode escolher um personagem ilustrado temático para representar sua área de interesse:",
+      "videos": [
+        "aluno/aluno-06-avatar.mp4"
+      ],
+      "sections": [
+        {
+          "id": "como-personalizar-seu-avatar-ilustrado",
+          "key": "5.3.",
+          "title": "Como personalizar seu Avatar ilustrado",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Além da sua foto de perfil, você pode escolher um personagem ilustrado temático para representar sua área de interesse:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Abra a galeria: na faixa cinza superior da Página Inicial, clique no botão roxo \"Alterar Avatar\".",
+                "Escolha o personagem: na janela \"Escolha seu Avatar\", role pelas opções temáticas (como Design, IA, TI, Engenharia, Programação, Saúde, Negócios, entre outras) e clique sobre o card desejado. Ele ficará marcado com borda roxa e check verde.",
+                "Confirme a troca: verifique a miniatura \"Selecionado\" no canto inferior esquerdo da janela e clique no botão roxo \"Escolher\"."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_24.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 5.5: Card central na Página Inicial com destaque no botão \"Alterar Avatar\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_25.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 5.6: Janela \"Escolha seu Avatar\" com o personagem \"Programação\" selecionado e botão \"Escolher\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_26.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 5.7: Novo avatar aplicado imediatamente ao painel superior do estudante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 6,
+      "group": "Aprendizado",
+      "slug": "trilhas",
+      "route": "/aluno/trilhas",
+      "title": "Trilhas Formativas",
+      "summary": "Para explorar todo o catálogo, clique em \"+ Buscar Mais Trilhas\" na sua Página Inicial (ou abra o menu ☰ no canto superior esquerdo > \"Meu Aprendizado\" > \"Trilhas Formativas\"). Na página \"Encontre Sua Próxima Trilha\":",
+      "videos": [
+        "aluno/aluno-07-trilhas-formativas.mp4",
+        "aluno/aluno-08-buscando-e-iniciando-trilha.mp4"
+      ],
+      "sections": [
+        {
+          "id": "buscar-e-filtrar-trilhas-no-cat-logo",
+          "key": "6.1.",
+          "title": "Buscar e filtrar trilhas no catálogo",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Para explorar todo o catálogo, clique em \"+ Buscar Mais Trilhas\" na sua Página Inicial (ou abra o menu ☰ no canto superior esquerdo > \"Meu Aprendizado\" > \"Trilhas Formativas\"). Na página \"Encontre Sua Próxima Trilha\":"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Busca por nome: digite uma palavra-chave no campo \"Buscar por título da trilha...\" no topo da tela.",
+                "Filtro por área: no quadro \"Eixos Temáticos\", use as setas \"<\" e \">\" para navegar pelas áreas e clique em um ou mais eixos (por exemplo, \"Gestão e Negócios\"). Para remover a seleção e voltar a ver todas as trilhas, clique em \"Limpar filtros\"."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_27.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 6.1: Catálogo \"Encontre Sua Próxima Trilha\" com destaque no campo de busca por título."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_28.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 6.2: Catálogo filtrado pelo eixo \"Gestão e Negócios\" e opção \"Limpar filtros\"."
+            }
+          ]
+        },
+        {
+          "id": "consultar-os-detalhes-e-iniciar-uma-trilha",
+          "key": "6.2.",
+          "title": "Consultar os detalhes e iniciar uma trilha",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Em qualquer card de trilha, clique no botão branco \"Detalhes\" para abrir a janela com a carga horária total, o resumo \"Sobre a Trilha\", os \"Eixos Temáticos\" e a lista completa de \"Formações\" que compõem o percurso. As formações são liberadas em sequência: a primeira fica disponível para início imediato e as seguintes exibem um cadeado até que você avance."
+            },
+            {
+              "type": "paragraph",
+              "text": "Para entrar na sala de aula, clique em \"Iniciar\" (ou em \"Continuar Trilha\", caso já tenha iniciado o percurso anteriormente)."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_29.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 6.3: Janela de detalhes da trilha \"Carreira / Protagonismo\" com destaque no botão \"Continuar Trilha\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 7,
+      "group": "Aprendizado",
+      "slug": "aulas-e-quiz",
+      "route": "/aluno/aulas-e-quiz",
+      "title": "Aulas e Quiz",
+      "summary": "O ambiente de estudo é dividido em duas áreas: o player de vídeo à esquerda e o painel \"CONTEÚDO\" à direita. Clique sobre a aula desejada (como \"Vídeo aula 01\") no painel direito para reproduzir o conteúdo. Quando precisar voltar ao catálogo ou painel anterior, utilize a seta \"←\" no canto superior esquerdo da barra roxa.",
+      "videos": [
+        "aluno/aluno-09-respondendo-quiz.mp4"
+      ],
+      "sections": [
+        {
+          "id": "assistir-s-videoaulas-no-ambiente-de-estudo",
+          "key": "6.3.",
+          "title": "Assistir às videoaulas no ambiente de estudo",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O ambiente de estudo é dividido em duas áreas: o player de vídeo à esquerda e o painel \"CONTEÚDO\" à direita. Clique sobre a aula desejada (como \"Vídeo aula 01\") no painel direito para reproduzir o conteúdo. Quando precisar voltar ao catálogo ou painel anterior, utilize a seta \"←\" no canto superior esquerdo da barra roxa."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_30.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 6.4: Ambiente de aula com videoaula em reprodução à esquerda e painel \"CONTEÚDO\" destacado à direita."
+            }
+          ]
+        },
+        {
+          "id": "responder-ao-quiz-e-concluir-a-se-o",
+          "key": "6.4.",
+          "title": "Responder ao Quiz e concluir a seção",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Após assistir à videoaula, fixe seu aprendizado respondendo ao questionário da seção:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Abra o questionário: no painel lateral direito \"CONTEÚDO\", clique no item \"Quiz\" (\"Responda as questões\").",
+                "Responda a cada questão: leia o enunciado, clique na alternativa escolhida e confira a correção imediata na tela. Em seguida, clique em \"Próxima Questão\" (na última pergunta, clique em \"Ver Resultado\").",
+                "Revise ou avance: na tela \"Quiz Finalizado!\", você confere o total de acertos e pode clicar em \"Refazer Quiz\" (caso queira tentar novamente) ou em \"Continuar Curso\".",
+                "Confirme a conclusão da seção: na janela verde \"Seção Concluída!\", confira o resumo da etapa e clique em \"Continuar Aprendendo\". Os itens concluídos ficam marcados com um check verde no painel \"CONTEÚDO\"."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_31.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 6.5: Clique no item \"Quiz\" na barra lateral \"CONTEÚDO\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_32.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 6.6: Questão respondida no Quiz com feedback visual imediato e botão \"Próxima Questão\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_33.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 6.7: Tela \"Quiz Finalizado!\" com opções \"Refazer Quiz\" e \"Continuar Curso\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_34.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 6.8: Confirmação \"Seção Concluída!\" ao completar todos os módulos da seção."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 8,
+      "group": "Aprendizado",
+      "slug": "certificados",
+      "route": "/aluno/certificados",
+      "title": "Meus Certificados",
+      "summary": "Pelo menu lateral (☰) > \"Meu Aprendizado\" > \"Meus Certificados\", você acessa a área dedicada a centralizar e acompanhar os certificados obtidos ao concluir as trilhas formativas na plataforma, exibindo também o total de certificados e a carga horária acumulada. Enquanto nenhuma trilha tiver sido finalizada, a tela apresenta o atalho \"Ver trilhas\" para direcionar você ao catálogo de cursos.",
+      "videos": [
+        "aluno/aluno-10-meus-certificados.mp4"
+      ],
+      "sections": [
+        {
+          "id": "meus-certificados",
+          "key": "6.5.",
+          "title": "Meus Certificados",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pelo menu lateral (☰) > \"Meu Aprendizado\" > \"Meus Certificados\", você acessa a área dedicada a centralizar e acompanhar os certificados obtidos ao concluir as trilhas formativas na plataforma, exibindo também o total de certificados e a carga horária acumulada. Enquanto nenhuma trilha tiver sido finalizada, a tela apresenta o atalho \"Ver trilhas\" para direcionar você ao catálogo de cursos."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_35.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 6.9: Tela \"Meus Certificados\", onde ficam reunidos os certificados das trilhas concluídas pelo estudante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 9,
+      "group": "Carreira e Apoio",
+      "slug": "simulador",
+      "route": "/aluno/simulador",
+      "title": "Simulador de Entrevistas com IA",
+      "summary": "Clique no ícone de menu hambúrguer (☰) no canto superior esquerdo da barra roxa, clique em \"Meu Aprendizado\" para expandir as opções e selecione \"Simulador de Entrevista\". Na tela de abertura, clique no botão roxo \"Começar Simulação\".",
+      "videos": [
+        "aluno/aluno-11-simulador-de-entrevistas.mp4"
+      ],
+      "sections": [
+        {
+          "id": "acessar-o-simulador-pelo-menu-principal",
+          "key": "7.1.",
+          "title": "Acessar o Simulador pelo menu principal",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique no ícone de menu hambúrguer (☰) no canto superior esquerdo da barra roxa, clique em \"Meu Aprendizado\" para expandir as opções e selecione \"Simulador de Entrevista\". Na tela de abertura, clique no botão roxo \"Começar Simulação\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_36.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 7.1: Acesso ao \"Simulador de Entrevista\" dentro do menu \"Meu Aprendizado\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_37.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 7.2: Tela inicial do Simulador de Entrevista com IA com destaque em \"Começar Simulação\"."
+            }
+          ]
+        },
+        {
+          "id": "conversar-com-a-ia-entrevistadora",
+          "key": "7.2.",
+          "title": "Conversar com a IA entrevistadora",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A IA inicia a conversa perguntando se você tem alguma entrevista agendada, para qual empresa e para qual cargo ou vaga, conduzindo em seguida etapas práticas de preparação e perguntas de recrutamento. Digite suas respostas no campo inferior \"Digite sua resposta aqui...\" e pressione Enter (ou clique no ícone de enviar à direita)."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_38.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 7.3: Diálogo prático de preparação para vaga no Simulador de Entrevista com IA."
+            }
+          ]
+        },
+        {
+          "id": "analisar-seu-relat-rio-de-feedback-ao-final-da-simula-o",
+          "key": "7.3.",
+          "title": "Analisar seu relatório de feedback ao final da simulação",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ao concluir a entrevista, a tela \"Simulação Encerrada\" apresenta um diagnóstico completo do seu desempenho:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Score Geral: percentual e nota de 0 a 10 acompanhados de uma justificativa geral.",
+                "Pontos Fortes e Pontos de Melhoria: listas numeradas destacando o que você fez bem e o que ajustar.",
+                "Notas por Dimensão: avaliação detalhada em 8 critérios (Clareza na comunicação, Objetividade, Aderência à vaga/setor, Uso de exemplos concretos, Estrutura da resposta, Autoconhecimento, Preparação sobre empresa/setor e Postura profissional).",
+                "Olhar do Recrutador e Versão Melhorada: mostra como um recrutador interpretaria suas falas e compara uma resposta original sua com uma sugestão mais forte.",
+                "Plano Rápido de Melhoria: três ações práticas para o seu próximo treino. No final da página, clique em \"Nova Simulação\" para praticar outra vaga ou em \"Sair\" para voltar ao portal."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_39.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 7.4: Resumo \"Simulação Encerrada\" exibindo o Score Geral e justificativa."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_40.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 7.5: Tabela \"Notas por Dimensão\" detalhando a nota em cada competência avaliada."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_41.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 7.6: Quadro \"Plano Rápido de Melhoria\" e botões finais \"Nova Simulação\" e \"Sair\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 10,
+      "group": "Carreira e Apoio",
+      "slug": "simulador-libras",
+      "route": "/aluno/simulador-libras",
+      "title": "Simulador com Acessibilidade em Libras",
+      "summary": "Todas as telas da plataforma contam com o botão azul flutuante do VLibras na borda direita para tradução em Língua Brasileira de Sinais:",
+      "videos": [
+        "aluno/aluno-12-simulador-de-entrevistas-libras.mp4"
+      ],
+      "sections": [
+        {
+          "id": "como-traduzir-a-entrevista-e-outras-telas-para-libras-com-o-vlibras",
+          "key": "7.4.",
+          "title": "Como traduzir a entrevista (e outras telas) para Libras com o VLibras",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Todas as telas da plataforma contam com o botão azul flutuante do VLibras na borda direita para tradução em Língua Brasileira de Sinais:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Ative o intérprete: passe o mouse sobre o ícone azul das mãos na lateral direita e clique em \"Acessível em VLibras\". A janela com o intérprete 3D será aberta.",
+                "Clique no texto que deseja traduzir: clique sobre qualquer balão de mensagem da IA no simulador (ou texto da página). O avatar começará imediatamente a sinalizar o conteúdo em Libras.",
+                "Controle ou amplie em tela cheia: use a barra inferior da janela do VLibras para pausar, ajustar a velocidade (\"1x\"), ativar legendas, pular um trecho ou clicar no ícone do canto inferior direito para expandir o intérprete em tela cheia."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_42.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 7.7: Ativação do botão lateral \"Acessível em VLibras\" no Simulador de Entrevista."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_43.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 7.8: Janela flutuante do VLibras traduzindo em Libras as perguntas da IA."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_44.webp",
+              "width": 1600,
+              "height": 907,
+              "caption": "Figura 7.9: Visualização do intérprete VLibras expandido em modo tela cheia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 11,
+      "group": "Carreira e Apoio",
+      "slug": "plataformas-emprego",
+      "route": "/aluno/plataformas-emprego",
+      "title": "Plataformas de Emprego",
+      "summary": "Para ampliar sua busca por vagas de estágio, aprendizagem e emprego efetivo, o CPS Carreiras reúne atalhos diretos para grandes portais de recrutamento do mercado e orientações rápidas de perfil profissional.",
+      "videos": [
+        "aluno/aluno-13-plataformas-de-emprego.mp4"
+      ],
+      "sections": [
+        {
+          "id": "plataformas-de-emprego-e-dicas-de-carreira",
+          "key": "8.",
+          "title": "Plataformas de Emprego e Dicas de Carreira",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Para ampliar sua busca por vagas de estágio, aprendizagem e emprego efetivo, o CPS Carreiras reúne atalhos diretos para grandes portais de recrutamento do mercado e orientações rápidas de perfil profissional."
+            }
+          ]
+        },
+        {
+          "id": "abrir-a-p-gina-plataformas-de-emprego",
+          "key": "8.1.",
+          "title": "Abrir a página \"Plataformas de Emprego\"",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Clique no menu hambúrguer (☰) no canto superior esquerdo da barra roxa, expanda \"Meu Aprendizado\" e clique na opção \"Plataformas de Emprego\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_45.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 8.1: Acesso ao item \"Plataformas de Emprego\" no menu \"Meu Aprendizado\"."
+            }
+          ]
+        },
+        {
+          "id": "escolher-um-portal-e-acessar-as-vagas",
+          "key": "8.2.",
+          "title": "Escolher um portal e acessar as vagas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A página apresenta seis plataformas recomendadas de acordo com o seu objetivo profissional:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "LinkedIn (Social Profissional): rede profissional voltada a networking e vagas corporativas.",
+                "Catho (Vagas Ilimitadas): portal com busca inteligente de vagas em todo o Brasil.",
+                "InfoJobs (Filtros Regionais): foco em busca por região e variedade de setores técnicos e operacionais.",
+                "Nube (Foco Acadêmico): especializado na inserção de jovens em vagas de estágio e aprendizagem.",
+                "CIEE (Top Empresas): instituição focada em oportunidades de estágio e programas de aprendizagem para estudantes.",
+                "Indeed (Líder Global): agregador mundial de vagas publicadas em milhares de sites."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Ao clicar no botão roxo \"Acessar plataforma ↗\" de qualquer card, o site oficial escolhido é aberto automaticamente em uma nova aba do navegador."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_46.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 8.2: Grade de portais na página \"Plataformas de Emprego\" com os botões \"Acessar plataforma ↗\"."
+            }
+          ]
+        },
+        {
+          "id": "consultar-as-dicas-para-turbinar-seu-perfil",
+          "key": "8.3.",
+          "title": "Consultar as \"Dicas para turbinar seu perfil\"",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "No final da página \"Plataformas de Emprego\", role até a seção \"Dicas para turbinar seu perfil\" e clique sobre cada pergunta para expandir recomendações práticas sobre como otimizar seu LinkedIn, quando utilizar o currículo Lattes (voltado à área acadêmica e pesquisa) e como configurar filtros e alertas de vagas no InfoJobs."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_47.webp",
+              "width": 1600,
+              "height": 783,
+              "caption": "Figura 8.3: Seção \"Dicas para turbinar seu perfil\" com as três orientações expandidas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 12,
+      "group": "Comunidade e Unidade",
+      "slug": "noticias-e-artigos",
+      "route": "/aluno/noticias-e-artigos",
+      "title": "Notícias e Artigos",
+      "summary": "Acessível pelo menu lateral (☰) > \"Notícias\", esta seção tem como objetivo manter o estudante atualizado sobre novidades da plataforma, lançamentos de trilhas, feiras de oportunidades, parcerias institucionais e dicas para o mercado de trabalho. Na página, você conta com:",
+      "videos": [
+        "aluno/aluno-14-noticias-e-artigos.mp4"
+      ],
+      "sections": [
+        {
+          "id": "not-cias",
+          "key": "9.1.",
+          "title": "Notícias",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acessível pelo menu lateral (☰) > \"Notícias\", esta seção tem como objetivo manter o estudante atualizado sobre novidades da plataforma, lançamentos de trilhas, feiras de oportunidades, parcerias institucionais e dicas para o mercado de trabalho. Na página, você conta com:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Busca por assunto: digite palavras-chave no campo \"Buscar notícias...\" no topo da página.",
+                "Filtros por categoria: selecione etiquetas como Carreira, Educação, Eventos, Pesquisa ou Tecnologia para filtrar os destaques.",
+                "Cards de notícias: cada cartão exibe a categoria, data de publicação, tempo estimado de leitura, título, resumo e o link \"Ler mais →\" para abrir a matéria completa."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_48.webp",
+              "width": 1558,
+              "height": 983,
+              "caption": "Figura 9.1: Tela \"Notícias\" com campo de busca, filtros por categoria e grade de publicações."
+            }
+          ]
+        },
+        {
+          "id": "artigos",
+          "key": "9.2.",
+          "title": "Artigos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acessível pelo menu lateral (☰) > \"Artigos\", esta área tem como objetivo disponibilizar conteúdos educativos e leituras complementares sobre carreira, educação e tecnologia, com opção de busca por título, filtros por categoria e acesso ao texto completo pelo link \"Ler mais →\"."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_49.webp",
+              "width": 1558,
+              "height": 749,
+              "caption": "Figura 9.2: Tela \"Artigos\" com busca, filtros temáticos e cards de leitura (imagens e títulos ilustrativos)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "aluno",
+      "profileLabel": "Aluno / Egresso",
+      "order": 13,
+      "group": "Comunidade e Unidade",
+      "slug": "area-da-unidade",
+      "route": "/aluno/area-da-unidade",
+      "title": "Botão do Pânico e Área da Unidade",
+      "summary": "Localizado na Página Inicial do estudante, logo abaixo do seu nome e da sua pontuação (ao lado da sua foto de perfil), o \"Botão do Pânico\" (em destaque vermelho/laranja) abre uma janela dedicada às trilhas específicas que precisam da sua atenção imediata.",
+      "videos": [
+        "aluno/aluno-15-botao-do-panico-e-area-da-unidade.mp4"
+      ],
+      "sections": [
+        {
+          "id": "bot-o-do-p-nico-trilhas-espec-ficas-recomendadas",
+          "key": "4.3.",
+          "title": "Botão do Pânico (trilhas específicas recomendadas)",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Localizado na Página Inicial do estudante, logo abaixo do seu nome e da sua pontuação (ao lado da sua foto de perfil), o \"Botão do Pânico\" (em destaque vermelho/laranja) abre uma janela dedicada às trilhas específicas que precisam da sua atenção imediata."
+            },
+            {
+              "type": "paragraph",
+              "text": "Diferentemente das trilhas de formação voltadas a áreas profissionais específicas, as trilhas exibidas no Botão do Pânico são sugestões complementares indicadas pela própria plataforma para o seu perfil, preparando você em competências transversais — como o desenvolvimento de soft skills e outras áreas importantes para a sua trajetória profissional."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ao clicar no botão, caso existam recomendações prioritárias disponíveis para você, elas serão listadas nessa janela; caso contrário, a tela exibirá o aviso \"Nenhuma trilha pendente\" (basta clicar em \"Fechar\" ou no ícone \"×\" para retornar à Página Inicial)."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_13.webp",
+              "width": 471,
+              "height": 179,
+              "caption": "Figura 4.3: Localização do \"Botão do Pânico\" na Página Inicial, abaixo do nome e ao lado da foto de perfil."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_14.webp",
+              "width": 1151,
+              "height": 638,
+              "caption": "Figura 4.4: Janela do \"Botão do Pânico\" exibindo o aviso quando não há trilhas específicas pendentes no momento."
+            }
+          ]
+        },
+        {
+          "id": "rea-da-unidade",
+          "key": "9.3.",
+          "title": "Área da Unidade",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Acessível pelo menu lateral (☰) > \"Área da Unidade\" (ou pelo botão \"Ver Unidade →\" na Página Inicial), esta seção tem como objetivo apresentar os dados institucionais, indicadores de engajamento e destaques da Etec ou Fatec em que você está matriculado:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Cabeçalho e Estatísticas da Unidade: exibe o nome e o endereço da unidade, além dos cartões com o total de \"Alunos Cadastrados\" e \"Professores Cadastrados\".",
+                "Engajamento dos Alunos e Alunos Mais Ativos: mostra o gráfico de evolução mensal (Alunos Ativos, Trilhas Iniciadas e Trilhas Concluídas) e o ranking dos estudantes com maior pontuação (XP) na unidade, com atalho \"Ver ranking completo →\".",
+                "Avisos, Eventos e Trilhas Mais Procuradas: na parte inferior da página, reúne os \"Avisos e Comunicados\", os \"Eventos\" cadastrados pela unidade e o carrossel com as \"Trilhas Mais Procuradas\" pelos colegas da escola."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_50.webp",
+              "width": 1558,
+              "height": 1130,
+              "caption": "Figura 9.3: Parte superior da \"Área da Unidade\" com cabeçalho, Estatísticas, gráfico de Engajamento e ranking (dados ilustrativos)."
+            },
+            {
+              "type": "image",
+              "src": "images/aluno/aluno_fig_51.webp",
+              "width": 1558,
+              "height": 1120,
+              "caption": "Figura 9.4: Parte inferior da \"Área da Unidade\" com Avisos e Comunicados, Eventos e carrossel \"Trilhas Mais Procuradas\"."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
