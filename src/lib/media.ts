@@ -3,7 +3,8 @@ import type { PerfilId, VideoTutorial } from "@/types/portal";
 const CDN_BASE = process.env.NEXT_PUBLIC_VIDEO_CDN_BASE?.replace(/\/$/, "");
 
 export function getVideoStreamUrl(video: VideoTutorial): string {
-  if (CDN_BASE) {
+  const isAdminVideo = video.arquivo.startsWith("administrador/");
+  if (CDN_BASE && !isAdminVideo) {
     return `${CDN_BASE}/${video.arquivo}`;
   }
   const params = new URLSearchParams({
@@ -13,8 +14,9 @@ export function getVideoStreamUrl(video: VideoTutorial): string {
 }
 
 export function getVideoDownloadUrl(video: VideoTutorial): string {
-  if (CDN_BASE) {
-    return `${CDN_BASE}/${video.arquivo}`;
+  const isAdminVideo = video.arquivo.startsWith("administrador/");
+  if (CDN_BASE && !isAdminVideo) {
+    return `${CDN_BASE}/${video.arquivo}?download=1`;
   }
   const params = new URLSearchParams({
     file: video.arquivo,
