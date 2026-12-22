@@ -1,4 +1,4 @@
-# Portal de Tutoriais — CPS Carreiras
+# Central de Tutoriais — CPS Carreiras
 
 Portal web de tutoriais, manuais e vídeos da plataforma **CPS Carreiras** (Centro Paula Souza), organizado por perfil de usuário: **Aluno**, **Professor**, **Superintendente / Coordenador** e **Administrador**.
 
